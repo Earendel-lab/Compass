@@ -53,4 +53,25 @@
     <string name="error">خطأ</string>
     <string name="ok">موافق</string>
     <string name="no_thanks">لا شكرًا</string>
+    <string name="rotation_title">التدوير</string>
+    <string name="rotation_summary">السماح للتطبيق بالتبديل بين الوضعين العمودي والأفقي عند تدوير الجهاز.</string>
+    <string name="rounded_bars_title">أشرطة مستديرة</string>
+    <string name="rounded_bars_summary">جعل أطراف أشرطة القرص مستديرة.</string>
+    <string name="sensor_alert_title">تنبيهات المستشعر</string>
+    <string name="sensor_alert_summary">عرض حالة المستشعر تلقائيًا عندما تكون القراءات غير موثوقة.</string>
+    <string name="sensor_sheet_bad">قد تكون القراءات غير دقيقة. حرّك جهازك على شكل الرقم 8 لمعايرة المستشعر.</string>
+    <string name="sensor_sheet_good">القراءات جيدة. يمكنك إعادة المعايرة في أي وقت بتحريك جهازك على شكل الرقم 8.</string>
+    <string name="customize_title">تخصيص</string>
+    <string name="arrow_head_title">رأس السهم</string>
+    <string name="arrow_head_summary">إضافة رأس سهم إلى شريط الاتجاه.</string>
+    <string name="hide_title_title">إخفاء العنوان</string>
+        <string name="hide_title_summary">إخفاء العناوين في الشاشة الرئيسية.</string>
+    <string name="roundness_title">الاستدارة</string>
+    <string name="visit_page">زيارة الصفحة</string>
+    <string name="level_title">الميزان</string>
+    <string name="angle_title">الزاوية</string>
+    <string name="website">الموقع الإلكتروني</string>
+    <string name="sensor_sheet_low">الدقة منخفضة. حرّك جهازك على شكل الرقم 8 لتحسينها.</string>
+    <string name="language">اللغة</string>
+    <string name="language_system">لغة النظام</string>
 </resources>

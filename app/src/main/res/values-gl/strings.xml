@@ -53,4 +53,25 @@
     <string name="source_code">Código fonte</string>
     <string name="version">Versión</string>
     <string name="ok">OK</string>
+    <string name="rotation_title">Rotación</string>
+    <string name="rotation_summary">Permitir que a aplicación cambie entre vertical e horizontal ao xirar o dispositivo.</string>
+    <string name="rounded_bars_title">Barras redondeadas</string>
+    <string name="rounded_bars_summary">Redondear os extremos das barras do dial.</string>
+    <string name="sensor_alert_title">Alertas do sensor</string>
+    <string name="sensor_alert_summary">Amosar o estado do sensor automaticamente cando as lecturas non sexan fiables.</string>
+    <string name="sensor_sheet_bad">As lecturas poden ser imprecisas. Move o dispositivo en forma de 8 para calibrar o sensor.</string>
+    <string name="sensor_sheet_good">As lecturas son boas. Podes recalibrar en calquera momento movendo o dispositivo en forma de 8.</string>
+    <string name="customize_title">Personalizar</string>
+    <string name="arrow_head_title">Punta de frecha</string>
+    <string name="arrow_head_summary">Engadir unha punta de frecha á barra de rumbo.</string>
+    <string name="hide_title_title">Agochar o título</string>
+        <string name="hide_title_summary">Agochar os títulos na pantalla principal.</string>
+    <string name="roundness_title">Redondez</string>
+    <string name="visit_page">Visitar a páxina</string>
+    <string name="level_title">Nivel</string>
+    <string name="angle_title">Ángulo</string>
+    <string name="website">Sitio web</string>
+    <string name="sensor_sheet_low">A precisión é baixa. Move o dispositivo en forma de 8 para melloralla.</string>
+    <string name="language">Idioma</string>
+    <string name="language_system">Predeterminado do sistema</string>
 </resources>

@@ -1,487 +1,210 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:paddingTop="8dp"
-    android:paddingBottom="24dp"
-    android:background="?android:attr/colorBackground">
+    android:background="?android:attr/colorBackground"
+    android:clipToPadding="false"
+    android:paddingBottom="48dp">
 
     <LinearLayout
+        android:id="@+id/settings_content"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:paddingHorizontal="8dp">
-
-        <!-- Compass Card -->
-        <LinearLayout
-            android:id="@+id/card_compass"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="@dimen/island_horizontal_margin"
-            android:layout_marginEnd="@dimen/island_horizontal_margin"
-            android:layout_marginTop="12dp"
-            android:background="@drawable/island_background"
-            android:orientation="vertical"
-            android:padding="20dp"
-            android:clipToPadding="false">
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:gravity="center_vertical">
-
-                <ImageView
-                    android:id="@+id/icon_compass"
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"
-                    android:layout_marginEnd="16dp"
-                    android:src="@drawable/ic_compass"
-                    android:tint="?attr/colorOnBackground"
-                    android:contentDescription="" />
-
-                <LinearLayout
-                    android:layout_width="0dp"
-                    android:layout_weight="1"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical">
-
-                    <TextView
-                        android:id="@+id/title_compass"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="@string/compass"
-                        android:textSize="18sp"
-                        android:textStyle="bold"
-                        android:textColor="?attr/colorOnBackground" />
-
-                    <TextView
-                        android:id="@+id/summary_compass"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Configure compass behavior"
-                        android:textSize="13sp"
-                        android:textColor="?attr/colorOnSurfaceVariant"
-                        android:alpha="0.8"
-                        android:layout_marginTop="2dp" />
-
+        android:paddingHorizontal="16dp"
+        android:paddingTop="4dp">
+            <TextView style="@style/Settings.Header" android:paddingTop="0dp" android:text="@string/night_mode" />
+            <LinearLayout android:id="@+id/row_theme_auto" style="@style/Settings.ChoiceRow" android:background="@drawable/segment_top">
+                <ImageView style="@style/Settings.Icon" android:src="@drawable/ic_theme_auto" />
+                <LinearLayout style="@style/Settings.Texts">
+                    <TextView style="@style/Settings.Title" android:text="@string/night_mode_follow_system" />
                 </LinearLayout>
-
+                <ImageView android:id="@+id/radio_theme_auto" style="@style/Settings.Radio" android:src="@drawable/ic_radio_unselected" />
             </LinearLayout>
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:layout_marginTop="16dp">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="horizontal"
-                    android:gravity="center_vertical"
-                    android:layout_marginBottom="12dp">
-
-                    <TextView
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:text="Use True North"
-                        android:textSize="15sp"
-                        android:textColor="?attr/colorOnBackground" />
-
-                    <com.earendel.compass.view.CustomToggleSwitch
-                        android:id="@+id/switch_true_north"
-                        android:layout_width="60dp"
-                        android:layout_height="36dp"
-                        android:contentDescription="Use True North" />
-
+            <LinearLayout android:id="@+id/row_theme_light" style="@style/Settings.ChoiceRow" android:background="@drawable/segment_middle">
+                <ImageView style="@style/Settings.Icon" android:src="@drawable/ic_theme_light" />
+                <LinearLayout style="@style/Settings.Texts">
+                    <TextView style="@style/Settings.Title" android:text="@string/night_mode_no" />
                 </LinearLayout>
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="horizontal"
-                    android:gravity="center_vertical"
-                    android:layout_marginBottom="12dp">
-
-                    <TextView
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:text="Haptic Feedback"
-                        android:textSize="15sp"
-                        android:textColor="?attr/colorOnBackground" />
-
-                    <com.earendel.compass.view.CustomToggleSwitch
-                        android:id="@+id/switch_haptic"
-                        android:layout_width="60dp"
-                        android:layout_height="36dp"
-                        android:contentDescription="Haptic Feedback" />
-
-                </LinearLayout>
-
+                <ImageView android:id="@+id/radio_theme_light" style="@style/Settings.Radio" android:src="@drawable/ic_radio_unselected" />
             </LinearLayout>
-
-        </LinearLayout>
-
-        <!-- Display Card -->
-        <LinearLayout
-            android:id="@+id/card_display"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="@dimen/island_horizontal_margin"
-            android:layout_marginEnd="@dimen/island_horizontal_margin"
-            android:layout_marginTop="16dp"
-            android:background="@drawable/island_background"
-            android:orientation="vertical"
-            android:padding="20dp"
-            android:clipToPadding="false">
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:gravity="center_vertical">
-
-                <ImageView
-                    android:id="@+id/icon_display"
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"
-                    android:layout_marginEnd="16dp"
-                    android:src="@drawable/ic_display_settings"
-                    android:tint="?attr/colorOnBackground"
-                    android:contentDescription="" />
-
-                <LinearLayout
-                    android:layout_width="0dp"
-                    android:layout_weight="1"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical">
-
-                    <TextView
-                        android:id="@+id/title_display"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="@string/display"
-                        android:textSize="18sp"
-                        android:textStyle="bold"
-                        android:textColor="?attr/colorOnBackground" />
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Theme and appearance settings"
-                        android:textSize="13sp"
-                        android:textColor="?attr/colorOnSurfaceVariant"
-                        android:alpha="0.8"
-                        android:layout_marginTop="2dp" />
-
+            <LinearLayout android:id="@+id/row_theme_dark" style="@style/Settings.ChoiceRow" android:background="@drawable/segment_bottom">
+                <ImageView style="@style/Settings.Icon" android:src="@drawable/ic_theme_dark" />
+                <LinearLayout style="@style/Settings.Texts">
+                    <TextView style="@style/Settings.Title" android:text="@string/night_mode_yes" />
                 </LinearLayout>
-
+                <ImageView android:id="@+id/radio_theme_dark" style="@style/Settings.Radio" android:src="@drawable/ic_radio_unselected" />
             </LinearLayout>
-
-            <RadioGroup
-                android:id="@+id/radio_night_mode"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:layout_marginTop="16dp">
-
-                <RadioButton
-                    android:id="@+id/radio_follow_system"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="@string/night_mode_follow_system"
-                    android:textSize="15sp"
-                    android:textColor="?attr/colorOnBackground"
-                    android:buttonTint="?attr/colorOnBackground"
-                    android:layout_marginBottom="8dp" />
-
-                <RadioButton
-                    android:id="@+id/radio_light"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="@string/night_mode_no"
-                    android:textSize="15sp"
-                    android:textColor="?attr/colorOnBackground"
-                    android:buttonTint="?attr/colorOnBackground"
-                    android:layout_marginBottom="8dp" />
-
-                <RadioButton
-                    android:id="@+id/radio_dark"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="@string/night_mode_yes"
-                    android:textSize="15sp"
-                    android:textColor="?attr/colorOnBackground"
-                    android:buttonTint="?attr/colorOnBackground" />
-
-            </RadioGroup>
-
-        </LinearLayout>
-
-        <!-- Rotation Card -->
-        <LinearLayout
-            android:id="@+id/card_rotation"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="@dimen/island_horizontal_margin"
-            android:layout_marginEnd="@dimen/island_horizontal_margin"
-            android:layout_marginTop="16dp"
-            android:background="@drawable/island_background"
-            android:orientation="vertical"
-            android:padding="20dp"
-            android:clipToPadding="false">
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:gravity="center_vertical"
-                android:layout_marginBottom="12dp">
-
-                <ImageView
-                    android:id="@+id/icon_rotation"
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"
-                    android:layout_marginEnd="16dp"
-                    android:src="@drawable/ic_screen_rotation"
-                    android:tint="?attr/colorOnBackground"
-                    android:contentDescription="" />
-
-                <LinearLayout
-                    android:layout_width="0dp"
-                    android:layout_weight="1"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical">
-
-                    <TextView
-                        android:id="@+id/title_rotation"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="@string/rotation_title"
-                        android:textSize="16sp"
-                        android:textStyle="bold"
-                        android:textColor="?attr/colorOnBackground" />
-
+            <TextView style="@style/Settings.Header" android:text="@string/language" />
+            <LinearLayout android:id="@+id/row_language" style="@style/Settings.LinkRow" android:background="@drawable/segment_single">
+                <ImageView style="@style/Settings.Icon" android:src="@drawable/ic_row_language" />
+                <LinearLayout style="@style/Settings.Texts">
+                    <TextView style="@style/Settings.AboutLabel" android:text="@string/language" />
+                    <TextView android:id="@+id/language_value" style="@style/Settings.AboutValue" />
                 </LinearLayout>
-
+                <ImageView style="@style/Settings.Arrow" android:src="@drawable/ic_chevron_right" />
             </LinearLayout>
-
-            <TextView
-                android:id="@+id/summary_rotation"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="@string/rotation_summary"
-                android:textSize="13sp"
-                android:textColor="?attr/colorOnSurfaceVariant"
-                android:alpha="0.8"
-                android:layout_marginBottom="12dp" />
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:gravity="center_vertical"
-                android:layout_marginTop="12dp">
-
-                <TextView
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text="Allow Rotation"
-                    android:textSize="15sp"
-                    android:textColor="?attr/colorOnBackground" />
-
+            <TextView style="@style/Settings.Header" android:text="@string/compass" />
+            <LinearLayout style="@style/Settings.Row" android:background="@drawable/segment_top">
+                <ImageView style="@style/Settings.Icon" android:src="@drawable/ic_row_north" />
+                <LinearLayout style="@style/Settings.Texts">
+                    <TextView style="@style/Settings.Title" android:text="@string/true_north" />
+                    <TextView style="@style/Settings.Summary" android:text="@string/true_north_summary" />
+                </LinearLayout>
+                <com.earendel.compass.view.CustomToggleSwitch
+                    android:id="@+id/switch_true_north"
+                    android:layout_width="52dp"
+                    android:layout_height="32dp"
+                    android:layout_marginStart="12dp"
+                    android:contentDescription="@string/true_north" />
+            </LinearLayout>
+            <LinearLayout style="@style/Settings.Row" android:background="@drawable/segment_middle">
+                <ImageView style="@style/Settings.Icon" android:src="@drawable/ic_row_vibrate" />
+                <LinearLayout style="@style/Settings.Texts">
+                    <TextView style="@style/Settings.Title" android:text="@string/haptic_feedback" />
+                    <TextView style="@style/Settings.Summary" android:text="@string/haptic_feedback_summary" />
+                </LinearLayout>
+                <com.earendel.compass.view.CustomToggleSwitch
+                    android:id="@+id/switch_haptic"
+                    android:layout_width="52dp"
+                    android:layout_height="32dp"
+                    android:layout_marginStart="12dp"
+                    android:contentDescription="@string/haptic_feedback" />
+            </LinearLayout>
+            <LinearLayout style="@style/Settings.Row" android:background="@drawable/segment_middle">
+                <ImageView style="@style/Settings.Icon" android:src="@drawable/ic_screen_rotation" />
+                <LinearLayout style="@style/Settings.Texts">
+                    <TextView style="@style/Settings.Title" android:text="@string/rotation_title" />
+                    <TextView style="@style/Settings.Summary" android:text="@string/rotation_summary" />
+                </LinearLayout>
                 <com.earendel.compass.view.CustomToggleSwitch
                     android:id="@+id/switch_rotation"
-                    android:layout_width="60dp"
-                    android:layout_height="36dp"
-                    android:contentDescription="Allow Rotation" />
-
+                    android:layout_width="52dp"
+                    android:layout_height="32dp"
+                    android:layout_marginStart="12dp"
+                    android:contentDescription="@string/rotation_title" />
             </LinearLayout>
-
-        </LinearLayout>
-
-        <!-- About Card -->
-        <LinearLayout
-            android:id="@+id/card_about"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="@dimen/island_horizontal_margin"
-            android:layout_marginEnd="@dimen/island_horizontal_margin"
-            android:layout_marginTop="16dp"
-            android:background="@drawable/island_background"
-            android:orientation="vertical"
-            android:padding="20dp"
-            android:clipToPadding="false">
-
+            <LinearLayout style="@style/Settings.Row" android:background="@drawable/segment_bottom">
+                <ImageView style="@style/Settings.Icon" android:src="@drawable/ic_row_sensor" />
+                <LinearLayout style="@style/Settings.Texts">
+                    <TextView style="@style/Settings.Title" android:text="@string/sensor_alert_title" />
+                    <TextView style="@style/Settings.Summary" android:text="@string/sensor_alert_summary" />
+                </LinearLayout>
+                <com.earendel.compass.view.CustomToggleSwitch
+                    android:id="@+id/switch_sensor_alert"
+                    android:layout_width="52dp"
+                    android:layout_height="32dp"
+                    android:layout_marginStart="12dp"
+                    android:contentDescription="@string/sensor_alert_title" />
+            </LinearLayout>
+            <TextView style="@style/Settings.Header" android:text="@string/customize_title" />
+            <LinearLayout style="@style/Settings.Row" android:background="@drawable/segment_top">
+                <ImageView style="@style/Settings.Icon" android:src="@drawable/ic_row_title" />
+                <LinearLayout style="@style/Settings.Texts">
+                    <TextView style="@style/Settings.Title" android:text="@string/hide_title_title" />
+                    <TextView style="@style/Settings.Summary" android:text="@string/hide_title_summary" />
+                </LinearLayout>
+                <com.earendel.compass.view.CustomToggleSwitch
+                    android:id="@+id/switch_hide_title"
+                    android:layout_width="52dp"
+                    android:layout_height="32dp"
+                    android:layout_marginStart="12dp"
+                    android:contentDescription="@string/hide_title_title" />
+            </LinearLayout>
+            <LinearLayout style="@style/Settings.Row" android:background="@drawable/segment_middle">
+                <ImageView style="@style/Settings.Icon" android:src="@drawable/ic_row_heading_bar" />
+                <LinearLayout style="@style/Settings.Texts">
+                    <TextView style="@style/Settings.Title" android:text="@string/arrow_head_title" />
+                    <TextView style="@style/Settings.Summary" android:text="@string/arrow_head_summary" />
+                </LinearLayout>
+                <com.earendel.compass.view.CustomToggleSwitch
+                    android:id="@+id/switch_arrow_head"
+                    android:layout_width="52dp"
+                    android:layout_height="32dp"
+                    android:layout_marginStart="12dp"
+                    android:contentDescription="@string/arrow_head_title" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/row_rounded_bars" style="@style/Settings.Row" android:background="@drawable/segment_bottom">
+                <ImageView style="@style/Settings.Icon" android:src="@drawable/ic_row_rounded_bars" />
+                <LinearLayout style="@style/Settings.Texts">
+                    <TextView style="@style/Settings.Title" android:text="@string/rounded_bars_title" />
+                    <TextView style="@style/Settings.Summary" android:text="@string/rounded_bars_summary" />
+                </LinearLayout>
+                <com.earendel.compass.view.CustomToggleSwitch
+                    android:id="@+id/switch_rounded_bars"
+                    android:layout_width="52dp"
+                    android:layout_height="32dp"
+                    android:layout_marginStart="12dp"
+                    android:contentDescription="@string/rounded_bars_title" />
+            </LinearLayout>
             <LinearLayout
+                android:id="@+id/slider_card"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:gravity="center_vertical"
-                android:layout_marginBottom="12dp">
-
-                <ImageView
-                    android:id="@+id/icon_about"
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"
-                    android:layout_marginEnd="16dp"
-                    android:src="@drawable/ic_about"
-                    android:tint="?attr/colorOnBackground"
-                    android:contentDescription="" />
-
-                <TextView
-                    android:id="@+id/title_about"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/about"
-                    android:textSize="18sp"
-                    android:textStyle="bold"
-                    android:textColor="?attr/colorOnBackground" />
-
-            </LinearLayout>
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
+                android:background="@drawable/segment_bottom"
                 android:orientation="vertical"
-                android:layout_marginTop="4dp">
-
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="12dp"
+                android:visibility="gone">
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:orientation="vertical"
-                    android:layout_marginBottom="12dp">
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
                     <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Author"
-                        android:textSize="12sp"
-                        android:textColor="?attr/colorOnSurfaceVariant"
-                        android:alpha="0.7"
-                        android:layout_marginBottom="4dp" />
+                        style="@style/Settings.SliderLabel"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="@string/roundness_title" />
                     <TextView
-                        android:id="@+id/author_link"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="@string/author_name"
-                        android:textSize="14sp"
-                        android:textColor="?attr/colorOnBackground" />
+                        android:id="@+id/roundness_value"
+                        style="@style/Settings.SliderValue" />
                 </LinearLayout>
-
-                <LinearLayout
+                <com.earendel.compass.view.TapbarSliderView
+                    android:id="@+id/slider_roundness"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:orientation="vertical"
-                    android:layout_marginBottom="12dp">
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="License"
-                        android:textSize="12sp"
-                        android:textColor="?attr/colorOnSurfaceVariant"
-                        android:alpha="0.7"
-                        android:layout_marginBottom="4dp" />
-                    <TextView
-                        android:id="@+id/license_link"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="@string/license_name"
-                        android:textSize="14sp"
-                        android:textColor="?attr/colorOnBackground" />
-                </LinearLayout>
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical"
-                    android:layout_marginBottom="12dp">
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Third Party Licenses"
-                        android:textSize="12sp"
-                        android:textColor="?attr/colorOnSurfaceVariant"
-                        android:alpha="0.7"
-                        android:layout_marginBottom="4dp" />
-                    <TextView
-                        android:id="@+id/third_party_link"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="@string/third_party_licenses"
-                        android:textSize="14sp"
-                        android:textColor="?attr/colorOnBackground" />
-                </LinearLayout>
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical"
-                    android:layout_marginBottom="12dp">
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="@string/original_source_code"
-                        android:textSize="12sp"
-                        android:textColor="?attr/colorOnSurfaceVariant"
-                        android:alpha="0.7"
-                        android:layout_marginBottom="4dp" />
-                    <TextView
-                        android:id="@+id/original_source_code_link"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="@string/source_code_name"
-                        android:textSize="14sp"
-                        android:textColor="?attr/colorOnBackground" />
-                </LinearLayout>
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical"
-                    android:layout_marginBottom="12dp">
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="@string/source_code"
-                        android:textSize="12sp"
-                        android:textColor="?attr/colorOnSurfaceVariant"
-                        android:alpha="0.7"
-                        android:layout_marginBottom="4dp" />
-                    <TextView
-                        android:id="@+id/source_code_link"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="@string/source_code_name"
-                        android:textSize="14sp"
-                        android:textColor="?attr/colorOnBackground" />
-                </LinearLayout>
-
-                <View
-                    android:layout_width="match_parent"
-                    android:layout_height="1dp"
-                    android:background="?attr/colorOutline"
-                    android:layout_marginVertical="8dp" />
-
-                <TextView
-                    android:id="@+id/version_text"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Version"
-                    android:textSize="14sp"
-                    android:textColor="?attr/colorOnSurfaceVariant"
-                    android:alpha="0.8" />
-
+                    android:contentDescription="@string/roundness_title" />
             </LinearLayout>
-
-        </LinearLayout>
-
-        <View android:layout_width="match_parent" android:layout_height="24dp" />
-
+            <TextView style="@style/Settings.Header" android:text="@string/about" />
+            <LinearLayout android:id="@+id/author_link" style="@style/Settings.LinkRow" android:background="@drawable/segment_top">
+                <ImageView style="@style/Settings.Icon" android:src="@drawable/ic_row_web" />
+                <LinearLayout style="@style/Settings.Texts">
+                    <TextView style="@style/Settings.AboutLabel" android:text="@string/website" />
+                    <TextView style="@style/Settings.AboutValue" android:text="@string/visit_page" />
+                </LinearLayout>
+                <ImageView style="@style/Settings.Arrow" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/source_code_link" style="@style/Settings.LinkRow" android:background="@drawable/segment_middle">
+                <ImageView style="@style/Settings.Icon" android:src="@drawable/ic_row_code" />
+                <LinearLayout style="@style/Settings.Texts">
+                    <TextView style="@style/Settings.AboutLabel" android:text="@string/source_code" />
+                    <TextView style="@style/Settings.AboutValue" android:text="@string/source_code_name" />
+                </LinearLayout>
+                <ImageView style="@style/Settings.Arrow" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/license_link" style="@style/Settings.LinkRow" android:background="@drawable/segment_middle">
+                <ImageView style="@style/Settings.Icon" android:src="@drawable/ic_row_doc" />
+                <LinearLayout style="@style/Settings.Texts">
+                    <TextView style="@style/Settings.AboutLabel" android:text="@string/license" />
+                    <TextView style="@style/Settings.AboutValue" android:text="@string/license_name" />
+                </LinearLayout>
+                <ImageView style="@style/Settings.Arrow" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/third_party_link" style="@style/Settings.LinkRow" android:background="@drawable/segment_middle">
+                <ImageView style="@style/Settings.Icon" android:src="@drawable/ic_row_list" />
+                <LinearLayout style="@style/Settings.Texts">
+                    <TextView style="@style/Settings.AboutLabel" android:text="@string/third_party_licenses" />
+                    <TextView style="@style/Settings.AboutValue" android:text="@string/third_party_licenses_summary" />
+                </LinearLayout>
+                <ImageView style="@style/Settings.Arrow" />
+            </LinearLayout>
+            <LinearLayout style="@style/Settings.Row" android:background="@drawable/segment_bottom">
+                <ImageView style="@style/Settings.Icon" android:src="@drawable/ic_row_info" />
+                <LinearLayout style="@style/Settings.Texts">
+                    <TextView style="@style/Settings.AboutLabel" android:text="@string/version" />
+                    <TextView android:id="@+id/version_text" style="@style/Settings.AboutValue" />
+                </LinearLayout>
+            </LinearLayout>
     </LinearLayout>
-
 </ScrollView>

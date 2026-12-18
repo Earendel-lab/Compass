@@ -1,21 +1,3 @@
-/*
- * This file is part of Compass.
- * Copyright (C) 2025 Philipp Bobek <philipp.bobek@mailbox.org>
- *
- * This program is free software: you can redistribute it and/or modify
- * it under the terms of the GNU General Public License as published by
- * the Free Software Foundation, either version 3 of the License, or
- * (at your option) any later version.
- *
- * Compass is distributed in the hope that it will be useful,
- * but WITHOUT ANY WARRANTY; without even the implied warranty of
- * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- * GNU General Public License for more details.
- *
- * You should have received a copy of the GNU General Public License
- * along with this program.  If not, see <http://www.gnu.org/licenses/>.
- */
-
 package com.earendel.compass.preference
 
 import android.content.Context
@@ -36,6 +18,10 @@ class PreferenceStore(context: Context, lifecycle: Lifecycle) {
     val trueNorth = MutableLiveData<Boolean>()
     val hapticFeedback = MutableLiveData<Boolean>()
     val isRotationEnabled = MutableLiveData<Boolean>()
+    val roundedBars = MutableLiveData<Boolean>()
+    val barRoundness = MutableLiveData<Int>()
+    val headingArrow = MutableLiveData<Boolean>()
+    val hideTitle = MutableLiveData<Boolean>()
     val nightMode = MutableLiveData<AppNightMode>()
     val accessLocationPermissionRequested = MutableLiveData<Boolean>()
 
@@ -46,6 +32,10 @@ class PreferenceStore(context: Context, lifecycle: Lifecycle) {
     private val trueNorthObserver = getTrueNorthObserver()
     private val hapticFeedbackObserver = getHapticFeedbackObserver()
     private val isRotationEnabledObserver = getIsRotationEnabledObserver()
+    private val roundedBarsObserver = getRoundedBarsObserver()
+    private val barRoundnessObserver = getBarRoundnessObserver()
+    private val headingArrowObserver = getHeadingArrowObserver()
+    private val hideTitleObserver = getHideTitleObserver()
     private val nightModeObserver = getNightModeObserver()
     private val accessLocationPermissionRequestedObserver = getAccessLocationPermissionRequestedObserver()
 
@@ -55,6 +45,10 @@ class PreferenceStore(context: Context, lifecycle: Lifecycle) {
         updateTrueNorth()
         updateHapticFeedback()
         updateIsRotationEnabled()
+        updateRoundedBars()
+        updateBarRoundness()
+        updateHeadingArrow()
+        updateHideTitle()
         updateNightMode()
         updateAccessLocationPermissionRequested()
 
@@ -67,6 +61,10 @@ class PreferenceStore(context: Context, lifecycle: Lifecycle) {
             trueNorth.observeForever(trueNorthObserver)
             hapticFeedback.observeForever(hapticFeedbackObserver)
             isRotationEnabled.observeForever(isRotationEnabledObserver)
+            roundedBars.observeForever(roundedBarsObserver)
+            barRoundness.observeForever(barRoundnessObserver)
+            headingArrow.observeForever(headingArrowObserver)
+            hideTitle.observeForever(hideTitleObserver)
             nightMode.observeForever(nightModeObserver)
             accessLocationPermissionRequested.observeForever(accessLocationPermissionRequestedObserver)
 
@@ -79,6 +77,10 @@ class PreferenceStore(context: Context, lifecycle: Lifecycle) {
             trueNorth.removeObserver(trueNorthObserver)
             hapticFeedback.removeObserver(hapticFeedbackObserver)
             isRotationEnabled.removeObserver(isRotationEnabledObserver)
+            roundedBars.removeObserver(roundedBarsObserver)
+            barRoundness.removeObserver(barRoundnessObserver)
+            headingArrow.removeObserver(headingArrowObserver)
+            hideTitle.removeObserver(hideTitleObserver)
             nightMode.removeObserver(nightModeObserver)
             accessLocationPermissionRequested.removeObserver(accessLocationPermissionRequestedObserver)
         }
@@ -90,6 +92,10 @@ class PreferenceStore(context: Context, lifecycle: Lifecycle) {
                 PreferenceConstants.TRUE_NORTH -> updateTrueNorth()
                 PreferenceConstants.HAPTIC_FEEDBACK -> updateHapticFeedback()
                 PreferenceConstants.IS_ROTATION_ENABLED -> updateIsRotationEnabled()
+                PreferenceConstants.ROUNDED_BARS -> updateRoundedBars()
+                PreferenceConstants.BAR_ROUNDNESS -> updateBarRoundness()
+                PreferenceConstants.HEADING_ARROW -> updateHeadingArrow()
+                PreferenceConstants.HIDE_TITLE -> updateHideTitle()
                 PreferenceConstants.NIGHT_MODE -> updateNightMode()
                 PreferenceConstants.ACCESS_LOCATION_PERMISSION_REQUESTED -> {
                     updateAccessLocationPermissionRequested()
@@ -119,6 +125,34 @@ class PreferenceStore(context: Context, lifecycle: Lifecycle) {
         }
     }
 
+
+    private fun updateRoundedBars() {
+        val storedValue = sharedPreferences.getBoolean(PreferenceConstants.ROUNDED_BARS, false)
+        if (roundedBars.value != storedValue) {
+            roundedBars.value = storedValue
+        }
+    }
+
+    private fun updateBarRoundness() {
+        val storedValue = sharedPreferences.getInt(PreferenceConstants.BAR_ROUNDNESS, PreferenceConstants.BAR_ROUNDNESS_DEFAULT)
+        if (barRoundness.value != storedValue) {
+            barRoundness.value = storedValue
+        }
+    }
+
+    private fun updateHeadingArrow() {
+        val storedValue = sharedPreferences.getBoolean(PreferenceConstants.HEADING_ARROW, true)
+        if (headingArrow.value != storedValue) {
+            headingArrow.value = storedValue
+        }
+    }
+
+    private fun updateHideTitle() {
+        val storedValue = sharedPreferences.getBoolean(PreferenceConstants.HIDE_TITLE, false)
+        if (hideTitle.value != storedValue) {
+            hideTitle.value = storedValue
+        }
+    }
 
     private fun updateNightMode() {
         val storedNightMode = sharedPreferences
@@ -160,6 +194,34 @@ class PreferenceStore(context: Context, lifecycle: Lifecycle) {
         Log.d(TAG, "Persisted isRotationEnabled: $it")
     }
 
+
+    private fun getRoundedBarsObserver(): (t: Boolean) -> Unit = {
+        sharedPreferences.edit {
+            putBoolean(PreferenceConstants.ROUNDED_BARS, it)
+        }
+        Log.d(TAG, "Persisted roundedBars: $it")
+    }
+
+    private fun getBarRoundnessObserver(): (t: Int) -> Unit = {
+        sharedPreferences.edit {
+            putInt(PreferenceConstants.BAR_ROUNDNESS, it)
+        }
+        Log.d(TAG, "Persisted barRoundness: $it")
+    }
+
+    private fun getHeadingArrowObserver(): (t: Boolean) -> Unit = {
+        sharedPreferences.edit {
+            putBoolean(PreferenceConstants.HEADING_ARROW, it)
+        }
+        Log.d(TAG, "Persisted headingArrow: $it")
+    }
+
+    private fun getHideTitleObserver(): (t: Boolean) -> Unit = {
+        sharedPreferences.edit {
+            putBoolean(PreferenceConstants.HIDE_TITLE, it)
+        }
+        Log.d(TAG, "Persisted hideTitle: $it")
+    }
 
     private fun getNightModeObserver(): (t: AppNightMode) -> Unit = {
         sharedPreferences.edit {

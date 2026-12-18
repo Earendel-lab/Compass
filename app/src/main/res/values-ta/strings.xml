@@ -53,4 +53,25 @@
     <string name="error">பிழை</string>
     <string name="ok">சரி</string>
     <string name="no_thanks">இல்லை நன்றி</string>
+    <string name="rotation_title">சுழற்சி</string>
+    <string name="rotation_summary">சாதனத்தைத் திருப்பும்போது செயலி செங்குத்து, கிடைமட்ட நிலைகளுக்கு மாற அனுமதிக்கவும்.</string>
+    <string name="rounded_bars_title">வட்டமான கோடுகள்</string>
+    <string name="rounded_bars_summary">டயலில் உள்ள கோடுகளின் முனைகளை வட்டமாக்கவும்.</string>
+    <string name="sensor_alert_title">உணரி எச்சரிக்கைகள்</string>
+    <string name="sensor_alert_summary">அளவீடுகள் நம்பகமற்றதாக இருக்கும்போது உணரி நிலையைத் தானாகக் காட்டவும்.</string>
+    <string name="sensor_sheet_bad">அளவீடுகள் தவறாக இருக்கலாம். உணரியை அளவுத்திருத்த சாதனத்தை 8 வடிவில் அசைக்கவும்.</string>
+    <string name="sensor_sheet_good">அளவீடுகள் சரியாக உள்ளன. சாதனத்தை 8 வடிவில் அசைத்து எப்போது வேண்டுமானாலும் மீண்டும் அளவுத்திருத்தலாம்.</string>
+    <string name="customize_title">தனிப்பயனாக்கு</string>
+    <string name="arrow_head_title">அம்பு முனை</string>
+    <string name="arrow_head_summary">திசைக் கோட்டில் அம்பு முனையைச் சேர்க்கவும்.</string>
+    <string name="hide_title_title">தலைப்பை மறைக்கவும்</string>
+        <string name="hide_title_summary">முதன்மைத் திரையில் தலைப்புகளை மறைக்கவும்.</string>
+    <string name="roundness_title">வட்டத்தன்மை</string>
+    <string name="visit_page">பக்கத்தைப் பார்</string>
+    <string name="level_title">மட்டமானி</string>
+    <string name="angle_title">கோணம்</string>
+    <string name="website">இணையதளம்</string>
+    <string name="sensor_sheet_low">துல்லியம் குறைவாக உள்ளது. அதை மேம்படுத்த சாதனத்தை 8 வடிவில் அசைக்கவும்.</string>
+    <string name="language">மொழி</string>
+    <string name="language_system">கணினி இயல்புநிலை</string>
 </resources>

@@ -53,4 +53,25 @@
     <string name="error">Chyba</string>
     <string name="ok">OK</string>
     <string name="no_thanks">Ne, díky</string>
+    <string name="rotation_title">Otáčení</string>
+    <string name="rotation_summary">Umožní aplikaci přepínat mezi zobrazením na výšku a na šířku při otáčení zařízení.</string>
+    <string name="rounded_bars_title">Zaoblené čárky</string>
+    <string name="rounded_bars_summary">Zaoblí konce čárek na ciferníku.</string>
+    <string name="sensor_alert_title">Upozornění senzoru</string>
+    <string name="sensor_alert_summary">Automaticky zobrazit stav senzoru, když jsou údaje nespolehlivé.</string>
+    <string name="sensor_sheet_bad">Údaje mohou být nepřesné. Kalibrujte senzor pohybem zařízení ve tvaru osmičky.</string>
+    <string name="sensor_sheet_good">Údaje vypadají dobře. Kalibraci můžete kdykoli zopakovat pohybem zařízení ve tvaru osmičky.</string>
+    <string name="customize_title">Přizpůsobení</string>
+    <string name="arrow_head_title">Hrot šipky</string>
+    <string name="arrow_head_summary">Přidá hrot šipky k ukazateli směru.</string>
+    <string name="hide_title_title">Skrýt nadpis</string>
+        <string name="hide_title_summary">Skrýt názvy na hlavní obrazovce.</string>
+    <string name="roundness_title">Zaoblení</string>
+    <string name="visit_page">Navštívit stránku</string>
+    <string name="level_title">Vodováha</string>
+    <string name="angle_title">Úhel</string>
+    <string name="website">Web</string>
+    <string name="sensor_sheet_low">Přesnost je nízká. Zlepšíte ji pohybem zařízení ve tvaru osmičky.</string>
+    <string name="language">Jazyk</string>
+    <string name="language_system">Podle systému</string>
 </resources>

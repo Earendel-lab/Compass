@@ -53,4 +53,25 @@
     <string name="error">Fejl</string>
     <string name="ok">OK</string>
     <string name="no_thanks">Nej tak</string>
+    <string name="rotation_title">Rotation</string>
+    <string name="rotation_summary">Lad appen skifte mellem stående og liggende visning, når du drejer enheden.</string>
+    <string name="rounded_bars_title">Afrundede streger</string>
+    <string name="rounded_bars_summary">Afrund enderne på stregerne på skiven.</string>
+    <string name="sensor_alert_title">Sensoradvarsler</string>
+    <string name="sensor_alert_summary">Vis automatisk sensorstatus, når målingerne er upålidelige.</string>
+    <string name="sensor_sheet_bad">Målingerne kan være unøjagtige. Bevæg enheden i et ottetal for at kalibrere sensoren.</string>
+    <string name="sensor_sheet_good">Målingerne ser gode ud. Du kan altid kalibrere igen ved at bevæge enheden i et ottetal.</string>
+    <string name="customize_title">Tilpas</string>
+    <string name="arrow_head_title">Pilespids</string>
+    <string name="arrow_head_summary">Føj en pilespids til retningsstregen.</string>
+    <string name="hide_title_title">Skjul titel</string>
+        <string name="hide_title_summary">Skjul titler på hovedskærmen.</string>
+    <string name="roundness_title">Rundhed</string>
+    <string name="visit_page">Besøg siden</string>
+    <string name="level_title">Vaterpas</string>
+    <string name="angle_title">Vinkel</string>
+    <string name="website">Websted</string>
+    <string name="sensor_sheet_low">Nøjagtigheden er lav. Bevæg enheden i et ottetal for at forbedre den.</string>
+    <string name="language">Sprog</string>
+    <string name="language_system">Systemets standard</string>
 </resources>

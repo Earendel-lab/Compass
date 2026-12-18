@@ -31,26 +31,26 @@ enum class SensorAccuracy(
     NO_CONTACT(
         R.string.sensor_accuracy_no_contact,
         R.drawable.ic_sensor_no_contact,
-        androidx.appcompat.R.attr.colorError
+        R.attr.settingsAlert
     ),
     UNRELIABLE(
         R.string.sensor_accuracy_unreliable,
         R.drawable.ic_sensor_unreliable,
-        androidx.appcompat.R.attr.colorError
+        R.attr.settingsAlert
     ),
     LOW(
         R.string.sensor_accuracy_low,
         R.drawable.ic_sensor_low,
-        androidx.appcompat.R.attr.colorError
+        R.attr.settingsAlert
     ),
     MEDIUM(
         R.string.sensor_accuracy_medium,
         R.drawable.ic_sensor_medium,
-        androidx.appcompat.R.attr.colorError
+        R.attr.settingsContent
     ),
     HIGH(
         R.string.sensor_accuracy_high,
         R.drawable.ic_sensor_high,
-        androidx.appcompat.R.attr.colorControlNormal
+        R.attr.settingsContent
     )
 }

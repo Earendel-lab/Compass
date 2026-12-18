@@ -53,4 +53,25 @@
     <string name="access_location_permission_rationale_message">Untuk menunjukkan arah utara yang sebenarnya, aplikasi ini perlu menentukan deklinasi magnetik berdasarkan lokasi Anda saat ini.</string>
     <string name="cardinal_direction_northwest">Barat Laut</string>
     <string name="sensor_calibration_text">Anda dapat mencoba meningkatkan akurasi sensor kapan saja dengan memutar perangkat dalam pola angka 8.</string>
+    <string name="rotation_title">Rotasi</string>
+    <string name="rotation_summary">Izinkan aplikasi beralih antara mode potret dan lanskap saat perangkat diputar.</string>
+    <string name="rounded_bars_title">Garis membulat</string>
+    <string name="rounded_bars_summary">Bulatkan ujung garis pada dial.</string>
+    <string name="sensor_alert_title">Peringatan sensor</string>
+    <string name="sensor_alert_summary">Tampilkan status sensor secara otomatis saat pembacaan tidak dapat diandalkan.</string>
+    <string name="sensor_sheet_bad">Pembacaan mungkin tidak akurat. Gerakkan perangkat membentuk angka 8 untuk mengalibrasi sensor.</string>
+    <string name="sensor_sheet_good">Pembacaan sudah baik. Anda dapat mengalibrasi ulang kapan saja dengan menggerakkan perangkat membentuk angka 8.</string>
+    <string name="customize_title">Sesuaikan</string>
+    <string name="arrow_head_title">Kepala panah</string>
+    <string name="arrow_head_summary">Tambahkan kepala panah pada garis arah.</string>
+    <string name="hide_title_title">Sembunyikan judul</string>
+        <string name="hide_title_summary">Sembunyikan judul di layar utama.</string>
+    <string name="roundness_title">Kebulatan</string>
+    <string name="visit_page">Kunjungi halaman</string>
+    <string name="level_title">Waterpas</string>
+    <string name="angle_title">Sudut</string>
+    <string name="website">Situs web</string>
+    <string name="sensor_sheet_low">Akurasi rendah. Gerakkan perangkat membentuk angka 8 untuk meningkatkannya.</string>
+    <string name="language">Bahasa</string>
+    <string name="language_system">Default sistem</string>
 </resources>

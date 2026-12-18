@@ -131,7 +131,6 @@ class LevelMeterView @JvmOverloads constructor(
         canvas.save()
         paint.color = getRotatingLineColor()
         canvas.rotate(spin + 90f, cx, cy)
-        // Draw rotating line as two segments starting from the ring radius to avoid overlapping inside
         canvas.drawLine(cx + ringRadius, cy, cx + ringRadius + lineLen, cy, paint)
         canvas.drawLine(cx - ringRadius, cy, cx - ringRadius - lineLen, cy, paint)
         canvas.restore()

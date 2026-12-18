@@ -53,4 +53,25 @@
     <string name="error">错误</string>
     <string name="ok">确定</string>
     <string name="no_thanks">不客气</string>
+    <string name="rotation_title">旋转</string>
+    <string name="rotation_summary">允许应用在旋转设备时切换竖屏和横屏。</string>
+    <string name="rounded_bars_title">圆角刻度</string>
+    <string name="rounded_bars_summary">将表盘刻度的两端设为圆角。</string>
+    <string name="sensor_alert_title">传感器提醒</string>
+    <string name="sensor_alert_summary">当读数不可靠时自动显示传感器状态。</string>
+    <string name="sensor_sheet_bad">读数可能不准确。请将设备按“8”字形移动以校准传感器。</string>
+    <string name="sensor_sheet_good">读数正常。您可以随时按“8”字形移动设备来重新校准。</string>
+    <string name="customize_title">个性化</string>
+    <string name="arrow_head_title">箭头</string>
+    <string name="arrow_head_summary">在朝向指示条上添加箭头。</string>
+    <string name="hide_title_title">隐藏标题</string>
+        <string name="hide_title_summary">隐藏主屏幕上的标题。</string>
+    <string name="roundness_title">圆角程度</string>
+    <string name="visit_page">访问页面</string>
+    <string name="level_title">水平仪</string>
+    <string name="angle_title">角度</string>
+    <string name="website">网站</string>
+    <string name="sensor_sheet_low">精度较低。请将设备按“8”字形移动以提高精度。</string>
+    <string name="language">语言</string>
+    <string name="language_system">跟随系统</string>
 </resources>

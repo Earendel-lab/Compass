@@ -1,21 +1,3 @@
-/*
- * This file is part of Compass.
- * Copyright (C) 2025 Philipp Bobek <philipp.bobek@mailbox.org>
- *
- * This program is free software: you can redistribute it and/or modify
- * it under the terms of the GNU General Public License as published by
- * the Free Software Foundation, either version 3 of the License, or
- * (at your option) any later version.
- *
- * Compass is distributed in the hope that it will be useful,
- * but WITHOUT ANY WARRANTY; without even the implied warranty of
- * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- * GNU General Public License for more details.
- *
- * You should have received a copy of the GNU General Public License
- * along with this program.  If not, see <http://www.gnu.org/licenses/>.
- */
-
 package com.earendel.compass
 
 import android.Manifest.permission.ACCESS_COARSE_LOCATION
@@ -23,7 +5,9 @@ import android.Manifest.permission.ACCESS_FINE_LOCATION
 import android.content.pm.PackageManager.PERMISSION_DENIED
 import android.os.Bundle
 import android.util.Log
+import android.view.View
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.app.AppCompatDelegate.setDefaultNightMode
 import androidx.core.app.ActivityCompat
@@ -38,6 +22,7 @@ import androidx.navigation.ui.setupActionBarWithNavController
 import com.earendel.compass.databinding.ActivityMainBinding
 import com.earendel.compass.model.AppNightMode
 import com.earendel.compass.preference.PreferenceStore
+import com.earendel.compass.view.CompassViewModel
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 
 private const val TAG = "MainActivity"
@@ -49,6 +34,9 @@ class MainActivity : AppCompatActivity() {
     private lateinit var binding: ActivityMainBinding
     private lateinit var appBarConfiguration: AppBarConfiguration
     private lateinit var preferenceStore: PreferenceStore
+    private val compassViewModel: CompassViewModel by viewModels()
+    private var currentDestinationId = View.NO_ID
+    private var hideMainScreenTitles = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -61,6 +49,19 @@ class MainActivity : AppCompatActivity() {
         appBarConfiguration = AppBarConfiguration(navController.graph)
         setupActionBarWithNavController(navController, appBarConfiguration)
         supportActionBar?.setDisplayShowTitleEnabled(false)
+        navController.addOnDestinationChangedListener { _, destination, _ ->
+            currentDestinationId = destination.id
+            binding.toolbarTitle.animate().cancel()
+            binding.toolbarTitle.alpha = 1f
+            binding.toolbarTitle.translationX = 0f
+            binding.toolbarTitle.translationY = 0f
+            binding.toolbarTitle.text = when (destination.id) {
+                R.id.PagerFragment -> getString(compassViewModel.titleRes(compassViewModel.pagerPage))
+                R.id.ThirdPartyLicenseFragment -> ""
+                else -> destination.label
+            }
+            applyTitleVisibility()
+        }
 
         initPreferenceStore()
     }
@@ -69,6 +70,15 @@ class MainActivity : AppCompatActivity() {
         preferenceStore = PreferenceStore(this, lifecycle)
         preferenceStore.nightMode.observe(this) { setNightMode(it) }
         preferenceStore.trueNorth.observe(this) { setupTrueNorthFunctionality(it) }
+        preferenceStore.hideTitle.observe(this) {
+            hideMainScreenTitles = it
+            applyTitleVisibility()
+        }
+    }
+
+    private fun applyTitleVisibility() {
+        val hideTitle = hideMainScreenTitles && currentDestinationId == R.id.PagerFragment
+        binding.toolbarTitle.visibility = if (hideTitle) View.GONE else View.VISIBLE
     }
 
     private fun setNightMode(appNightMode: AppNightMode) {

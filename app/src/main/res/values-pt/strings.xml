@@ -53,4 +53,25 @@
     <string name="location_error_message">Localização não disponível</string>
     <string name="third_party_licenses">Licenças de terceiros</string>
     <string name="third_party_licenses_summary">Licenças de bibliotecas de código aberto incluídas</string>
+    <string name="rotation_title">Rotação</string>
+    <string name="rotation_summary">Permitir que a aplicação alterne entre vertical e horizontal ao rodar o dispositivo.</string>
+    <string name="rounded_bars_title">Barras arredondadas</string>
+    <string name="rounded_bars_summary">Arredondar as extremidades das barras do mostrador.</string>
+    <string name="sensor_alert_title">Alertas do sensor</string>
+    <string name="sensor_alert_summary">Mostrar automaticamente o estado do sensor quando as leituras não são fiáveis.</string>
+    <string name="sensor_sheet_bad">As leituras podem estar incorretas. Mova o dispositivo em forma de 8 para calibrar o sensor.</string>
+    <string name="sensor_sheet_good">As leituras estão boas. Pode recalibrar a qualquer momento movendo o dispositivo em forma de 8.</string>
+    <string name="customize_title">Personalizar</string>
+    <string name="arrow_head_title">Ponta de seta</string>
+    <string name="arrow_head_summary">Adicionar uma ponta de seta à barra de direção.</string>
+    <string name="hide_title_title">Ocultar título</string>
+        <string name="hide_title_summary">Ocultar títulos no ecrã principal.</string>
+    <string name="roundness_title">Arredondamento</string>
+    <string name="visit_page">Visitar página</string>
+    <string name="level_title">Nível</string>
+    <string name="angle_title">Ângulo</string>
+    <string name="website">Site</string>
+    <string name="sensor_sheet_low">A precisão é baixa. Mova o dispositivo em forma de 8 para a melhorar.</string>
+    <string name="language">Idioma</string>
+    <string name="language_system">Predefinição do sistema</string>
 </resources>

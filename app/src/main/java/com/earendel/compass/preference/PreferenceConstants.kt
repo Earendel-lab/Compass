@@ -1,21 +1,3 @@
-/*
- * This file is part of Compass.
- * Copyright (C) 2024 Philipp Bobek <philipp.bobek@mailbox.org>
- *
- * This program is free software: you can redistribute it and/or modify
- * it under the terms of the GNU General Public License as published by
- * the Free Software Foundation, either version 3 of the License, or
- * (at your option) any later version.
- *
- * Compass is distributed in the hope that it will be useful,
- * but WITHOUT ANY WARRANTY; without even the implied warranty of
- * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- * GNU General Public License for more details.
- *
- * You should have received a copy of the GNU General Public License
- * along with this program.  If not, see <http://www.gnu.org/licenses/>.
- */
-
 package com.earendel.compass.preference
 
 object PreferenceConstants {
@@ -25,6 +7,17 @@ object PreferenceConstants {
     const val HAPTIC_FEEDBACK = "haptic_feedback"
 
     const val IS_ROTATION_ENABLED = "is_rotation_enabled"
+
+    const val ROUNDED_BARS = "rounded_bars"
+
+    const val SENSOR_ALERT_AUTO = "sensor_alert_auto"
+
+    const val BAR_ROUNDNESS = "bar_roundness"
+    const val BAR_ROUNDNESS_DEFAULT = 100
+
+    const val HEADING_ARROW = "heading_arrow"
+
+    const val HIDE_TITLE = "hide_title"
 
     const val NIGHT_MODE = "night_mode"
     const val NIGHT_MODE_VALUE_FOLLOW_SYSTEM = "follow_system"

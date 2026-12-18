@@ -53,4 +53,25 @@
     <string name="magnetic_north">Bắc từ</string>
     <string name="third_party_licenses">Giấy phép của bên thứ ba</string>
     <string name="third_party_licenses_summary">Giấy phép của các thư viện nguồn mở được bao gồm</string>
+    <string name="rotation_title">Xoay</string>
+    <string name="rotation_summary">Cho phép ứng dụng chuyển giữa chế độ dọc và ngang khi bạn xoay thiết bị.</string>
+    <string name="rounded_bars_title">Vạch bo tròn</string>
+    <string name="rounded_bars_summary">Bo tròn đầu các vạch trên mặt la bàn.</string>
+    <string name="sensor_alert_title">Cảnh báo cảm biến</string>
+    <string name="sensor_alert_summary">Tự động hiện trạng thái cảm biến khi số đo không đáng tin cậy.</string>
+    <string name="sensor_sheet_bad">Số đo có thể bị sai lệch. Di chuyển thiết bị theo hình số 8 để hiệu chỉnh cảm biến.</string>
+    <string name="sensor_sheet_good">Số đo tốt. Bạn có thể hiệu chỉnh lại bất cứ lúc nào bằng cách di chuyển thiết bị theo hình số 8.</string>
+    <string name="customize_title">Tùy chỉnh</string>
+    <string name="arrow_head_title">Đầu mũi tên</string>
+    <string name="arrow_head_summary">Thêm đầu mũi tên vào vạch hướng.</string>
+    <string name="hide_title_title">Ẩn tiêu đề</string>
+        <string name="hide_title_summary">Ẩn tiêu đề trên màn hình chính.</string>
+    <string name="roundness_title">Độ bo tròn</string>
+    <string name="visit_page">Truy cập trang</string>
+    <string name="level_title">Thước thủy</string>
+    <string name="angle_title">Góc</string>
+    <string name="website">Trang web</string>
+    <string name="sensor_sheet_low">Độ chính xác thấp. Di chuyển thiết bị theo hình số 8 để cải thiện.</string>
+    <string name="language">Ngôn ngữ</string>
+    <string name="language_system">Mặc định của hệ thống</string>
 </resources>

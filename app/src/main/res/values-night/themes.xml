@@ -1,26 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 
-<!--
-  ~ This file is part of Compass.
-  ~ Copyright (C) 2024 Philipp Bobek <philipp.bobek@mailbox.org>
-  ~
-  ~ This program is free software: you can redistribute it and/or modify
-  ~ it under the terms of the GNU General Public License as published by
-  ~ the Free Software Foundation, either version 3 of the License, or
-  ~ (at your option) any later version.
-  ~
-  ~ Compass is distributed in the hope that it will be useful,
-  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
-  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-  ~ GNU General Public License for more details.
-  ~
-  ~ You should have received a copy of the GNU General Public License
-  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
-  -->
-
 <resources>
 
   <style name="Base.Theme.App" parent="Theme.Material3.Dark">
+        <item name="settingsCard">@color/settings_card</item>
+        <item name="settingsAlert">@color/sensor_alert</item>
+        <item name="settingsContent">@color/settings_content</item>
+        <item name="settingsContentInverse">@color/settings_content_inverse</item>
+        <item name="settingsMuted">@color/settings_muted</item>
+        <item name="settingsOutline">@color/settings_outline</item>
+        <item name="settingsSwitchOff">@color/settings_switch_off</item>
+        <item name="settingsTrack">@color/settings_track</item>
+        <item name="settingsPressedRipple">@color/settings_pressed_ripple</item>
     <item name="colorPrimary">@color/md_theme_dark_primary</item>
     <item name="colorOnPrimary">@color/md_theme_dark_onPrimary</item>
     <item name="colorPrimaryContainer">@color/md_theme_dark_primaryContainer</item>
@@ -48,7 +39,6 @@
     <item name="colorSurfaceInverse">@color/md_theme_dark_inverseSurface</item>
     <item name="colorPrimaryInverse">@color/md_theme_dark_inversePrimary</item>
 
-    <!-- Preference Refinements -->
     <item name="preferenceCategoryStyle">@style/Preference.Category.App</item>
     <item name="android:listDivider">@null</item>
     <item name="android:divider">@null</item>
@@ -61,24 +51,19 @@
     <item name="listPreferenceStyle">@style/Widget.App.Preference</item>
     <item name="preferenceInformationStyle">@style/Widget.App.Preference</item>
 
-    <!-- Material 3 Expressive Switch Styles -->
     <item name="android:switchStyle">@style/Widget.App.Switch</item>
 
-    <!-- Force Monochrome Accents -->
     <item name="colorControlNormal">?attr/colorOnSurfaceVariant</item>
     <item name="colorControlActivated">?attr/colorOnBackground</item>
     <item name="colorControlHighlight">?attr/colorOutline</item>
     <item name="colorAccent">?attr/colorOnBackground</item>
 
-    <!-- Force Pure AMOLED Black Surface/Background -->
     <item name="android:colorBackground">@color/pure_black</item>
     <item name="colorSurface">@color/pure_black</item>
-    <!-- Use soft charcoal containers on dark mode (island) -->
     <item name="colorSurfaceVariant">@color/island_dark</item>
     <item name="elevationOverlayEnabled">false</item>
     <item name="android:windowBackground">@color/pure_black</item>
 
-    <!-- Rounded Menus and Dialogs -->
     <item name="materialAlertDialogTheme">@style/ThemeOverlay.App.MaterialAlertDialog</item>
     <item name="android:elevation">0dp</item>
   </style>
@@ -87,12 +72,10 @@
     <item name="android:navigationBarColor">?android:attr/colorBackground</item>
     <item name="android:statusBarColor">?android:attr/colorBackground</item>
 
-    <!-- Strict Text Colors -->
     <item name="android:textColorPrimary">?attr/colorOnBackground</item>
     <item name="android:textColorSecondary">?attr/colorOnSurfaceVariant</item>
     <item name="android:textColorHint">?attr/colorOutline</item>
 
-    <!-- Ghost Line Cleanup & Menu Rounding -->
     <item name="android:windowTransitionBackgroundFadeDuration">0</item>
     <item name="android:listDivider">@null</item>
     <item name="android:defaultFocusHighlightEnabled">false</item>
@@ -107,7 +90,6 @@
     <item name="thumbTint">@color/pure_white</item>
     <item name="trackTint">@color/pure_black</item>
     <item name="trackDecorationTint">@color/pure_white</item>
-    <!-- Proportions enforced by thumb/track drawables (avoid unknown style attrs) -->
   </style>
 
   <style name="Widget.App.PopupMenu" parent="Widget.Material3.PopupMenu">

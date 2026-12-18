@@ -53,4 +53,25 @@
     <string name="error">Error</string>
     <string name="ok">OK</string>
     <string name="no_thanks">Nee bedankt</string>
+    <string name="rotation_title">Draaien</string>
+    <string name="rotation_summary">Laat de app wisselen tussen staand en liggend wanneer je het apparaat draait.</string>
+    <string name="rounded_bars_title">Afgeronde streepjes</string>
+    <string name="rounded_bars_summary">Rond de uiteinden van de streepjes op de wijzerplaat af.</string>
+    <string name="sensor_alert_title">Sensormeldingen</string>
+    <string name="sensor_alert_summary">Toon de sensorstatus automatisch wanneer de metingen onbetrouwbaar zijn.</string>
+    <string name="sensor_sheet_bad">De metingen kunnen afwijken. Beweeg je apparaat in een 8-vorm om de sensor te kalibreren.</string>
+    <string name="sensor_sheet_good">De metingen zien er goed uit. Je kunt altijd opnieuw kalibreren door je apparaat in een 8-vorm te bewegen.</string>
+    <string name="customize_title">Aanpassen</string>
+    <string name="arrow_head_title">Pijlpunt</string>
+    <string name="arrow_head_summary">Voeg een pijlpunt toe aan de richtingsstreep.</string>
+    <string name="hide_title_title">Titel verbergen</string>
+        <string name="hide_title_summary">Titels op het hoofdscherm verbergen.</string>
+    <string name="roundness_title">Afronding</string>
+    <string name="visit_page">Pagina bezoeken</string>
+    <string name="level_title">Waterpas</string>
+    <string name="angle_title">Hoek</string>
+    <string name="website">Website</string>
+    <string name="sensor_sheet_low">De nauwkeurigheid is laag. Beweeg je apparaat in een 8-vorm om die te verbeteren.</string>
+    <string name="language">Taal</string>
+    <string name="language_system">Systeemstandaard</string>
 </resources>

@@ -80,9 +80,6 @@ object MathUtils {
     fun getClosestNumberFromInterval(number: Float, interval: Float): Float =
         (number / interval).roundToInt() * interval
 
-    /**
-     * @see <a href="https://math.stackexchange.com/questions/2275439/check-if-point-on-circle-is-between-two-other-points-on-circle">Stackexchange</a>
-     */
     fun isAzimuthBetweenTwoPoints(azimuth: Azimuth, pointA: Azimuth, pointB: Azimuth): Boolean {
         val aToB = (pointB.degrees - pointA.degrees + 360f) % 360f
         val aToAzimuth = (azimuth.degrees - pointA.degrees + 360f) % 360f

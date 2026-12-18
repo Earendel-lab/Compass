@@ -47,7 +47,7 @@ class InclinometerView @JvmOverloads constructor(
         isDither = true
         strokeCap = Paint.Cap.ROUND
         strokeJoin = Paint.Join.ROUND
-        strokeWidth = dp(6.0f) // Increased thickness as requested
+        strokeWidth = dp(6.0f)
     }
 
     private var cx = 0f
@@ -80,16 +80,13 @@ class InclinometerView @JvmOverloads constructor(
     override fun onDraw(canvas: Canvas) {
         paint.color = if (inCenter) greenColor else textColorPrimary
 
-        // paint the outer ring
         paint.style = Paint.Style.STROKE
         canvas.drawCircle(cx, cy, ringRadius, paint)
 
-        // paint lines
         val half = ringRadius * 0.5f
         canvas.drawLine(cx, cy - half, cx, cy + half, paint)
         canvas.drawLine(cx - half, cy, cx + half, cy, paint)
 
-        // paint the moving circle
         paint.style = Paint.Style.FILL
         canvas.drawCircle(bubbleX, bubbleY, bubbleRadius, paint)
     }
@@ -98,7 +95,6 @@ class InclinometerView @JvmOverloads constructor(
         var r = roll
         var p = pitch
 
-        // Clamp so bubble never leaves circle
         val len = sqrt(r * r + p * p)
         if (len > 1f) {
             r /= len
@@ -108,7 +104,6 @@ class InclinometerView @JvmOverloads constructor(
         val targetX = cx + r * ringRadius
         val targetY = cy + p * ringRadius
 
-        // Proper smoothing toward target
         bubbleX += (targetX - bubbleX) * SMOOTH
         bubbleY += (targetY - bubbleY) * SMOOTH
 

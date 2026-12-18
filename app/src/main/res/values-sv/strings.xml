@@ -53,4 +53,25 @@
     <string name="error">Fel</string>
     <string name="ok">OK</string>
     <string name="no_thanks">Nej tack</string>
+    <string name="rotation_title">Rotation</string>
+    <string name="rotation_summary">Låt appen växla mellan stående och liggande läge när du vrider enheten.</string>
+    <string name="rounded_bars_title">Rundade streck</string>
+    <string name="rounded_bars_summary">Runda av ändarna på strecken på urtavlan.</string>
+    <string name="sensor_alert_title">Sensorvarningar</string>
+    <string name="sensor_alert_summary">Visa sensorstatus automatiskt när mätvärdena är opålitliga.</string>
+    <string name="sensor_sheet_bad">Mätvärdena kan vara felaktiga. Rör enheten i en åtta för att kalibrera sensorn.</string>
+    <string name="sensor_sheet_good">Mätvärdena ser bra ut. Du kan kalibrera om när som helst genom att röra enheten i en åtta.</string>
+    <string name="customize_title">Anpassa</string>
+    <string name="arrow_head_title">Pilspets</string>
+    <string name="arrow_head_summary">Lägg till en pilspets på riktningsstrecket.</string>
+    <string name="hide_title_title">Dölj titel</string>
+        <string name="hide_title_summary">Dölj titlar på huvudskärmen.</string>
+    <string name="roundness_title">Rundning</string>
+    <string name="visit_page">Besök sidan</string>
+    <string name="level_title">Vattenpass</string>
+    <string name="angle_title">Vinkel</string>
+    <string name="website">Webbplats</string>
+    <string name="sensor_sheet_low">Noggrannheten är låg. Rör enheten i en åtta för att förbättra den.</string>
+    <string name="language">Språk</string>
+    <string name="language_system">Systemstandard</string>
 </resources>

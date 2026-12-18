@@ -53,4 +53,25 @@
     <string name="author">Аутор</string>
     <string name="third_party_licenses">Лиценце трећих страна</string>
     <string name="magnetic_north">Магнетни Север</string>
+    <string name="rotation_title">Ротација</string>
+    <string name="rotation_summary">Дозволи апликацији да прелази између усправног и водоравног приказа при окретању уређаја.</string>
+    <string name="rounded_bars_title">Заобљене црте</string>
+    <string name="rounded_bars_summary">Заобли крајеве црта на бројчанику.</string>
+    <string name="sensor_alert_title">Упозорења сензора</string>
+    <string name="sensor_alert_summary">Аутоматски прикажи статус сензора када су очитавања непоуздана.</string>
+    <string name="sensor_sheet_bad">Очитавања могу бити нетачна. Померајте уређај у облику осмице да бисте калибрисали сензор.</string>
+    <string name="sensor_sheet_good">Очитавања су добра. Можете поново калибрисати у сваком тренутку померањем уређаја у облику осмице.</string>
+    <string name="customize_title">Прилагоди</string>
+    <string name="arrow_head_title">Врх стрелице</string>
+    <string name="arrow_head_summary">Додај врх стрелице на ознаку смера.</string>
+    <string name="hide_title_title">Сакриј наслов</string>
+        <string name="hide_title_summary">Сакриј наслове на главном екрану.</string>
+    <string name="roundness_title">Заобљеност</string>
+    <string name="visit_page">Посети страницу</string>
+    <string name="level_title">Либела</string>
+    <string name="angle_title">Угао</string>
+    <string name="website">Веб-сајт</string>
+    <string name="sensor_sheet_low">Тачност је ниска. Померајте уређај у облику осмице да бисте је побољшали.</string>
+    <string name="language">Језик</string>
+    <string name="language_system">Подразумевано системско</string>
 </resources>

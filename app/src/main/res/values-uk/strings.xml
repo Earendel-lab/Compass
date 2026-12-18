@@ -53,4 +53,25 @@
     <string name="error">Помилка</string>
     <string name="ok">ОК</string>
     <string name="no_thanks">Ні, дякую</string>
+    <string name="rotation_title">Обертання</string>
+    <string name="rotation_summary">Дозволити застосунку перемикатися між книжковою та альбомною орієнтацією під час обертання пристрою.</string>
+    <string name="rounded_bars_title">Заокруглені поділки</string>
+    <string name="rounded_bars_summary">Заокруглювати кінці поділок на циферблаті.</string>
+    <string name="sensor_alert_title">Сповіщення датчика</string>
+    <string name="sensor_alert_summary">Автоматично показувати стан датчика, коли показники ненадійні.</string>
+    <string name="sensor_sheet_bad">Показники можуть бути неточними. Опишіть пристроєм вісімку, щоб відкалібрувати датчик.</string>
+    <string name="sensor_sheet_good">Показники в нормі. Ви можете повторити калібрування будь-коли, описавши пристроєм вісімку.</string>
+    <string name="customize_title">Налаштування вигляду</string>
+    <string name="arrow_head_title">Вістря стрілки</string>
+    <string name="arrow_head_summary">Додати вістря стрілки до вказівника напрямку.</string>
+    <string name="hide_title_title">Приховати заголовок</string>
+        <string name="hide_title_summary">Приховати заголовки на головному екрані.</string>
+    <string name="roundness_title">Заокруглення</string>
+    <string name="visit_page">Відкрити сторінку</string>
+    <string name="level_title">Рівень</string>
+    <string name="angle_title">Кут</string>
+    <string name="website">Вебсайт</string>
+    <string name="sensor_sheet_low">Точність низька. Опишіть пристроєм вісімку, щоб підвищити її.</string>
+    <string name="language">Мова</string>
+    <string name="language_system">Як у системі</string>
 </resources>

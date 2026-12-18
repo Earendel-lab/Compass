@@ -53,4 +53,25 @@
     <string name="error">त्रुटि</string>
     <string name="ok">जी|</string>
     <string name="no_thanks">जी नहीं| धन्यवाद|</string>
+    <string name="rotation_title">रोटेशन</string>
+    <string name="rotation_summary">डिवाइस घुमाने पर ऐप को पोर्ट्रेट और लैंडस्केप मोड के बीच बदलने दें।</string>
+    <string name="rounded_bars_title">गोल पट्टियाँ</string>
+    <string name="rounded_bars_summary">डायल की पट्टियों के सिरे गोल करें।</string>
+    <string name="sensor_alert_title">सेंसर अलर्ट</string>
+    <string name="sensor_alert_summary">रीडिंग भरोसेमंद न होने पर सेंसर की स्थिति अपने-आप दिखाएँ।</string>
+    <string name="sensor_sheet_bad">रीडिंग गलत हो सकती हैं। सेंसर कैलिब्रेट करने के लिए डिवाइस को 8 के आकार में घुमाएँ।</string>
+    <string name="sensor_sheet_good">रीडिंग सही लग रही हैं। डिवाइस को 8 के आकार में घुमाकर कभी भी दोबारा कैलिब्रेट कर सकते हैं।</string>
+    <string name="customize_title">कस्टमाइज़ करें</string>
+    <string name="arrow_head_title">तीर की नोक</string>
+    <string name="arrow_head_summary">दिशा वाली पट्टी पर तीर की नोक जोड़ें।</string>
+    <string name="hide_title_title">शीर्षक छिपाएँ</string>
+        <string name="hide_title_summary">मुख्य स्क्रीन पर शीर्षक छिपाएँ।</string>
+    <string name="roundness_title">गोलाई</string>
+    <string name="visit_page">पेज पर जाएँ</string>
+    <string name="level_title">लेवल</string>
+    <string name="angle_title">कोण</string>
+    <string name="website">वेबसाइट</string>
+    <string name="sensor_sheet_low">सटीकता कम है। इसे बेहतर करने के लिए डिवाइस को 8 के आकार में घुमाएँ।</string>
+    <string name="language">भाषा</string>
+    <string name="language_system">सिस्टम डिफ़ॉल्ट</string>
 </resources>

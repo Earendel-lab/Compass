@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Settings.Header" parent="">
+        <item name="android:fontFamily">@font/geist_variable</item>
+        <item name="android:fontVariationSettings" tools:targetApi="26">\'wght\' 500</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">?attr/settingsMuted</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingBottom">6dp</item>
+    </style>
+    <style name="Settings.Title" parent="">
+        <item name="android:fontFamily">@font/geist_variable</item>
+        <item name="android:fontVariationSettings" tools:targetApi="26">\'wght\' 500</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">?attr/settingsContent</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="Settings.Summary" parent="">
+        <item name="android:fontFamily">@font/geist_variable</item>
+        <item name="android:fontVariationSettings" tools:targetApi="26">\'wght\' 400</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">?attr/settingsMuted</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">2dp</item>
+    </style>
+    <style name="Toolbar.Title" parent="">
+        <item name="android:fontFamily">@font/geist_variable</item>
+        <item name="android:fontVariationSettings" tools:targetApi="26">\'wght\' 600</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">?attr/settingsContent</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="Settings.Row" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:layout_marginBottom">2dp</item>
+    </style>
+    <style name="Settings.ChoiceRow" parent="Settings.Row">
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingBottom">16dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+    <style name="Settings.LinkRow" parent="Settings.Row">
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+    <style name="Settings.AboutLabel" parent="">
+        <item name="android:fontFamily">@font/geist_variable</item>
+        <item name="android:fontVariationSettings" tools:targetApi="26">\'wght\' 500</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">?attr/settingsMuted</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="Settings.AboutValue" parent="">
+        <item name="android:fontFamily">@font/geist_variable</item>
+        <item name="android:fontVariationSettings" tools:targetApi="26">\'wght\' 600</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">?attr/settingsContent</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="Settings.SliderLabel" parent="">
+        <item name="android:fontFamily">@font/geist_variable</item>
+        <item name="android:fontVariationSettings" tools:targetApi="26">\'wght\' 500</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">?attr/settingsContent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="Settings.SliderValue" parent="">
+        <item name="android:fontFamily">@font/geist_variable</item>
+        <item name="android:fontVariationSettings" tools:targetApi="26">\'wght\' 700</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">?attr/settingsContent</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="Sheet.Label" parent="">
+        <item name="android:fontFamily">@font/geist_variable</item>
+        <item name="android:fontVariationSettings" tools:targetApi="26">\'wght\' 500</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">?attr/settingsMuted</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="Sheet.Title" parent="">
+        <item name="android:fontFamily">@font/geist_variable</item>
+        <item name="android:fontVariationSettings" tools:targetApi="26">\'wght\' 700</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">?attr/settingsContent</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="Sheet.Body" parent="">
+        <item name="android:fontFamily">@font/geist_variable</item>
+        <item name="android:fontVariationSettings" tools:targetApi="26">\'wght\' 400</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+        <item name="android:textColor">?attr/settingsMuted</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="Settings.Radio" parent="">
+        <item name="android:layout_width">24dp</item>
+        <item name="android:layout_height">24dp</item>
+        <item name="android:layout_marginStart">12dp</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+    <style name="Settings.Arrow" parent="">
+        <item name="android:layout_width">20dp</item>
+        <item name="android:layout_height">20dp</item>
+        <item name="android:layout_marginStart">12dp</item>
+        <item name="android:src">@drawable/ic_arrow_up_right</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+    <style name="Settings.Icon" parent="">
+        <item name="android:layout_width">24dp</item>
+        <item name="android:layout_height">24dp</item>
+        <item name="android:layout_marginEnd">16dp</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+    <style name="Settings.Texts" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+</resources>

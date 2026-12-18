@@ -53,4 +53,25 @@
     <string name="error">Błąd</string>
     <string name="ok">OK</string>
     <string name="no_thanks">Nie, dziękuję</string>
+    <string name="rotation_title">Obracanie</string>
+    <string name="rotation_summary">Pozwól aplikacji przełączać się między układem pionowym i poziomym podczas obracania urządzenia.</string>
+    <string name="rounded_bars_title">Zaokrąglone kreski</string>
+    <string name="rounded_bars_summary">Zaokrąglij końce kresek na tarczy.</string>
+    <string name="sensor_alert_title">Alerty czujnika</string>
+    <string name="sensor_alert_summary">Automatycznie pokazuj stan czujnika, gdy odczyty są niewiarygodne.</string>
+    <string name="sensor_sheet_bad">Odczyty mogą być niedokładne. Porusz urządzeniem po kształcie ósemki, aby skalibrować czujnik.</string>
+    <string name="sensor_sheet_good">Odczyty są prawidłowe. Możesz w każdej chwili ponownie skalibrować czujnik, poruszając urządzeniem po kształcie ósemki.</string>
+    <string name="customize_title">Dostosuj</string>
+    <string name="arrow_head_title">Grot strzałki</string>
+    <string name="arrow_head_summary">Dodaj grot strzałki do wskaźnika kierunku.</string>
+    <string name="hide_title_title">Ukryj tytuł</string>
+        <string name="hide_title_summary">Ukryj tytuły na ekranie głównym.</string>
+    <string name="roundness_title">Zaokrąglenie</string>
+    <string name="visit_page">Odwiedź stronę</string>
+    <string name="level_title">Poziomica</string>
+    <string name="angle_title">Kąt</string>
+    <string name="website">Strona internetowa</string>
+    <string name="sensor_sheet_low">Dokładność jest niska. Porusz urządzeniem po kształcie ósemki, aby ją poprawić.</string>
+    <string name="language">Język</string>
+    <string name="language_system">Domyślny systemowy</string>
 </resources>

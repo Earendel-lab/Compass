@@ -53,4 +53,25 @@
     <string name="access_location_permission_rationale_message">為了指向正確的北方，我們需要根據您目前的位置確定磁偏角。</string>
     <string name="haptic_feedback_summary">當指南針方向改變時裝置會發出震動回饋。</string>
     <string name="display">顯示</string>
+    <string name="rotation_title">旋轉</string>
+    <string name="rotation_summary">允許應用程式在旋轉裝置時切換直向與橫向。</string>
+    <string name="rounded_bars_title">圓角刻度</string>
+    <string name="rounded_bars_summary">將錶盤刻度兩端設為圓角。</string>
+    <string name="sensor_alert_title">感應器提醒</string>
+    <string name="sensor_alert_summary">當讀數不可靠時自動顯示感應器狀態。</string>
+    <string name="sensor_sheet_bad">讀數可能不準確。請以「8」字形移動裝置來校正感應器。</string>
+    <string name="sensor_sheet_good">讀數正常。您可以隨時以「8」字形移動裝置重新校正。</string>
+    <string name="customize_title">自訂</string>
+    <string name="arrow_head_title">箭頭</string>
+    <string name="arrow_head_summary">在方向指示條上加入箭頭。</string>
+    <string name="hide_title_title">隱藏標題</string>
+        <string name="hide_title_summary">隱藏主畫面上的標題。</string>
+    <string name="roundness_title">圓角程度</string>
+    <string name="visit_page">造訪頁面</string>
+    <string name="level_title">水平儀</string>
+    <string name="angle_title">角度</string>
+    <string name="website">網站</string>
+    <string name="sensor_sheet_low">精確度偏低。請以「8」字形移動裝置來提升精確度。</string>
+    <string name="language">語言</string>
+    <string name="language_system">系統預設</string>
 </resources>

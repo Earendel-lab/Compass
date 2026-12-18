@@ -53,4 +53,25 @@
     <string name="no_thanks">Ei kiitos</string>
     <string name="third_party_licenses">Kolmannen osapuolen lisenssit</string>
     <string name="third_party_licenses_summary">Mukana olevien avoimen lähdekoodin kirjastojen lisenssit</string>
+    <string name="rotation_title">Kierto</string>
+    <string name="rotation_summary">Salli sovelluksen vaihtaa pysty- ja vaakanäkymän välillä, kun käännät laitetta.</string>
+    <string name="rounded_bars_title">Pyöristetyt viivat</string>
+    <string name="rounded_bars_summary">Pyöristä asteikon viivojen päät.</string>
+    <string name="sensor_alert_title">Anturihälytykset</string>
+    <string name="sensor_alert_summary">Näytä anturin tila automaattisesti, kun lukemat ovat epäluotettavia.</string>
+    <string name="sensor_sheet_bad">Lukemat voivat olla epätarkkoja. Kalibroi anturi liikuttamalla laitetta kahdeksikon muotoisesti.</string>
+    <string name="sensor_sheet_good">Lukemat näyttävät hyviltä. Voit kalibroida uudelleen milloin tahansa liikuttamalla laitetta kahdeksikon muotoisesti.</string>
+    <string name="customize_title">Mukauta</string>
+    <string name="arrow_head_title">Nuolenkärki</string>
+    <string name="arrow_head_summary">Lisää suuntaviivaan nuolenkärki.</string>
+    <string name="hide_title_title">Piilota otsikko</string>
+        <string name="hide_title_summary">Piilota aloitusnäytön otsikot.</string>
+    <string name="roundness_title">Pyöreys</string>
+    <string name="visit_page">Avaa sivu</string>
+    <string name="level_title">Vesivaaka</string>
+    <string name="angle_title">Kulma</string>
+    <string name="website">Verkkosivusto</string>
+    <string name="sensor_sheet_low">Tarkkuus on heikko. Paranna sitä liikuttamalla laitetta kahdeksikon muotoisesti.</string>
+    <string name="language">Kieli</string>
+    <string name="language_system">Järjestelmän oletus</string>
 </resources>

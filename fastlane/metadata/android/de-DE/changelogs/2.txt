@@ -1,2 +1,0 @@
-- Lesbare Himmelsrichtung
-- Sensorgenauigkeits Dialog

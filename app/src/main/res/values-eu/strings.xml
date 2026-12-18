@@ -53,4 +53,25 @@
     <string name="about">Honi buruz</string>
     <string name="author">Egilea</string>
     <string name="ok">Ados</string>
+    <string name="rotation_title">Biraketa</string>
+    <string name="rotation_summary">Utzi aplikazioari orientazio bertikalaren eta horizontalaren artean aldatzen gailua biratzean.</string>
+    <string name="rounded_bars_title">Barra biribilduak</string>
+    <string name="rounded_bars_summary">Biribildu esferako barren muturrak.</string>
+    <string name="sensor_alert_title">Sentsorearen alertak</string>
+    <string name="sensor_alert_summary">Erakutsi sentsorearen egoera automatikoki irakurketak fidagarriak ez direnean.</string>
+    <string name="sensor_sheet_bad">Baliteke irakurketak zehatzak ez izatea. Mugitu gailua 8 itxuran sentsorea kalibratzeko.</string>
+    <string name="sensor_sheet_good">Irakurketak onak dira. Edozein unetan kalibra dezakezu berriro, gailua 8 itxuran mugituz.</string>
+    <string name="customize_title">Pertsonalizatu</string>
+    <string name="arrow_head_title">Gezi-punta</string>
+    <string name="arrow_head_summary">Gehitu gezi-punta bat norabidearen barrari.</string>
+    <string name="hide_title_title">Ezkutatu izenburua</string>
+        <string name="hide_title_summary">Ezkutatu izenburuak pantaila nagusian.</string>
+    <string name="roundness_title">Biribiltasuna</string>
+    <string name="visit_page">Bisitatu orria</string>
+    <string name="level_title">Nibela</string>
+    <string name="angle_title">Angelua</string>
+    <string name="website">Webgunea</string>
+    <string name="sensor_sheet_low">Zehaztasuna txikia da. Mugitu gailua 8 itxuran hobetzeko.</string>
+    <string name="language">Hizkuntza</string>
+    <string name="language_system">Sistemaren lehenetsia</string>
 </resources>

@@ -1,31 +1,16 @@
-/*
- * This file is part of Compass.
- * Copyright (C) 2024 Philipp Bobek <philipp.bobek@mailbox.org>
- *
- * This program is free software: you can redistribute it and/or modify
- * it under the terms of the GNU General Public License as published by
- * the Free Software Foundation, either version 3 of the License, or
- * (at your option) any later version.
- *
- * Compass is distributed in the hope that it will be useful,
- * but WITHOUT ANY WARRANTY; without even the implied warranty of
- * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- * GNU General Public License for more details.
- *
- * You should have received a copy of the GNU General Public License
- * along with this program.  If not, see <http://www.gnu.org/licenses/>.
- */
-
 package com.earendel.compass.view
 
 import android.animation.ValueAnimator
 import android.content.Context
-import android.graphics.*
+import android.graphics.Canvas
+import android.graphics.Color
+import android.graphics.Paint
+import android.graphics.RectF
 import android.util.AttributeSet
 import android.view.MotionEvent
 import android.view.View
 import android.view.animation.DecelerateInterpolator
-import androidx.core.content.ContextCompat
+import com.google.android.material.color.MaterialColors
 import com.earendel.compass.R
 
 class CustomToggleSwitch @JvmOverloads constructor(
@@ -35,123 +20,47 @@ class CustomToggleSwitch @JvmOverloads constructor(
 ) : View(context, attrs, defStyleAttr) {
 
     private var isChecked = false
-    private var thumbPosition = 0f // 0f = off, 1f = on
-    private var thumbSizeProgress = 0f // 0f = small, 1f = large
-    private var thumbAnimator: ValueAnimator? = null
-    private var thumbSizeAnimator: ValueAnimator? = null
+    private var progress = 0f
+    private var animator: ValueAnimator? = null
     private var onCheckedChangeListener: ((Boolean) -> Unit)? = null
 
-    // Paint for background track
-    private val trackPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-        style = Paint.Style.FILL
-    }
+    private val paint = Paint(Paint.ANTI_ALIAS_FLAG)
+    private val bounds = RectF()
 
-    // Paint for thumb
-    private val thumbPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-        style = Paint.Style.FILL
-    }
+    private val contentColor = MaterialColors.getColor(context, R.attr.settingsContent, Color.BLACK)
+    private val cardColor = MaterialColors.getColor(context, R.attr.settingsCard, Color.WHITE)
+    private val offColor = MaterialColors.getColor(context, R.attr.settingsSwitchOff, Color.GRAY)
 
-    // Paint for shadow
-    private val shadowPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-        style = Paint.Style.FILL
-    }
-
-    // Paint for checkmark icon
-    private val checkPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-        style = Paint.Style.STROKE
-        strokeWidth = 2f
-        strokeCap = Paint.Cap.ROUND
-        strokeJoin = Paint.Join.ROUND
-    }
-
-    // M3 Colors - On state
-    private val colorOnTrack = Color.parseColor("#000000") // AMOLED Black
-    private val colorOnThumb = Color.WHITE
-
-    // M3 Colors - Off state
-    private val colorOffTrack = Color.parseColor("#808080") // Slightly darker grey when OFF
-    private val colorOffThumb = Color.parseColor("#F5F5F5") // Very Light Grey/White
-
-    // Dimensions (M3 standard: 52dp x 32dp)
     private val trackHeightDp = 32f
     private val trackWidthDp = 52f
-    private val thumbRadiusMinDp = 10f  // OFF state: 20dp diameter
-    private val thumbRadiusMaxDp = 13f  // ON state: 26dp diameter
-    private val offShiftDp = 0f // Will be handled in positioning logic
+    private val thumbRadiusMinDp = 11.4f
+    private val thumbRadiusMaxDp = 12f
 
     override fun onDraw(canvas: Canvas) {
         super.onDraw(canvas)
 
-        val width = width.toFloat()
-        val height = height.toFloat()
-        val centerY = height / 2
+        val trackColor = if (isChecked) contentColor else offColor
 
-        // Interpolate track color based on position
-        val trackColor = if (isChecked) colorOnTrack else colorOffTrack
-        trackPaint.color = trackColor
+        val inset = 1f.dpToPx()
+        bounds.set(inset, inset, width - inset, height - inset)
+        val radius = bounds.height() / 2
 
-        // Draw track with full rounded corners
-        val trackRadius = height / 2
-        canvas.drawRoundRect(
-            RectF(0f, 0f, width, height),
-            trackRadius,
-            trackRadius,
-            trackPaint
-        )
+        paint.style = Paint.Style.FILL
+        paint.color = trackColor
+        canvas.drawRoundRect(bounds, radius, radius, paint)
 
-        // Calculate thumb position
-        // Calculate thumb radius based on progress
-        val thumbRadiusMin = thumbRadiusMinDp.dpToPx()
-        val thumbRadiusMax = thumbRadiusMaxDp.dpToPx()
-        val thumbRadius = thumbRadiusMin + (thumbRadiusMax - thumbRadiusMin) * thumbSizeProgress
+        paint.style = Paint.Style.STROKE
+        paint.strokeWidth = 2f.dpToPx()
+        paint.color = trackColor
+        canvas.drawRoundRect(bounds, radius, radius, paint)
 
-        // Calculate thumb position - ensure it stays within bounds
-        val trackPadding = 3f // Small padding from edge
-        val minX = trackPadding + thumbRadius
-        val maxX = width - trackPadding - thumbRadius
-        // When ON: shift thumb toward left (more padding on right)
-        // When OFF: shift thumb toward right (gap from left edge)
-        val onStateShiftLeft = 5f.dpToPx() // Left shift when ON
-        val offStateShiftRight = 5f.dpToPx() // Right shift when OFF for gap from left (increased)
-        val thumbX = if (thumbPosition > 0.5f) {
-            // Transitioning to or at ON state - shift left
-            (minX + offStateShiftRight) * (1f - thumbPosition) + (maxX - onStateShiftLeft) * thumbPosition
-        } else {
-            // Transitioning to or at OFF state - shift right
-            (minX + offStateShiftRight) * (1f - thumbPosition) + maxX * thumbPosition
-        }
+        val thumbRadius = (thumbRadiusMinDp + (thumbRadiusMaxDp - thumbRadiusMinDp) * progress).dpToPx()
+        val start = height / 2f
+        val thumbX = start + (width - start * 2) * progress
 
-        // Draw shadow/elevation for thumb
-        shadowPaint.color = Color.argb(20, 0, 0, 0)
-        shadowPaint.setShadowLayer(6f, 0f, 2f, Color.argb(30, 0, 0, 0))
-        canvas.drawCircle(thumbX, centerY, thumbRadius, shadowPaint)
-
-        // Draw thumb with M3 style
-        val thumbColor = if (isChecked) colorOnThumb else colorOffThumb
-        thumbPaint.color = thumbColor
-        thumbPaint.setShadowLayer(0f, 0f, 0f, Color.TRANSPARENT)
-        canvas.drawCircle(thumbX, centerY, thumbRadius, thumbPaint)
-
-        // Draw checkmark icon when ON
-        if (isChecked && thumbSizeProgress > 0.3f) {
-            // Scale checkmark based on thumb size
-            val checkScale = thumbRadius / 13f.dpToPx() // Scale to thumb size
-            val checkSize = 11f.dpToPx() * checkScale // Increased from 8f for bigger tick
-            
-            checkPaint.color = Color.BLACK
-            checkPaint.strokeWidth = 3f * checkScale // Increased from 2.5f
-            
-            // Draw checkmark path (simplified tick)
-            val checkPath = Path().apply {
-                // Start point (bottom left of check)
-                moveTo(thumbX - checkSize * 0.3f, centerY)
-                // Middle point (bottom of check)
-                lineTo(thumbX - checkSize * 0.1f, centerY + checkSize * 0.25f)
-                // End point (top right of check)
-                lineTo(thumbX + checkSize * 0.35f, centerY - checkSize * 0.3f)
-            }
-            canvas.drawPath(checkPath, checkPaint)
-        }
+        paint.style = Paint.Style.FILL
+        paint.color = if (isChecked) cardColor else contentColor
+        canvas.drawCircle(thumbX, height / 2f, thumbRadius, paint)
     }
 
     override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
@@ -178,24 +87,29 @@ class CustomToggleSwitch @JvmOverloads constructor(
             MotionEvent.ACTION_DOWN,
             MotionEvent.ACTION_MOVE -> return true
             MotionEvent.ACTION_UP -> {
-                toggle()
+                performClick()
                 return true
             }
         }
         return super.onTouchEvent(event)
     }
 
+    override fun performClick(): Boolean {
+        toggle()
+        return super.performClick()
+    }
+
     fun toggle() {
         isChecked = !isChecked
-        animateThumb()
+        animateTo(if (isChecked) 1f else 0f)
         onCheckedChangeListener?.invoke(isChecked)
     }
 
     fun setChecked(checked: Boolean) {
-        if (isChecked != checked) {
-            isChecked = checked
-            animateThumb()
-        }
+        animator?.cancel()
+        isChecked = checked
+        progress = if (checked) 1f else 0f
+        invalidate()
     }
 
     fun isChecked(): Boolean = isChecked
@@ -204,39 +118,18 @@ class CustomToggleSwitch @JvmOverloads constructor(
         onCheckedChangeListener = listener
     }
 
-    private fun animateThumb() {
-        thumbAnimator?.cancel()
-        thumbSizeAnimator?.cancel()
-
-        // Animate thumb position
-        thumbAnimator = ValueAnimator.ofFloat(
-            thumbPosition,
-            if (isChecked) 1f else 0f
-        ).apply {
+    private fun animateTo(target: Float) {
+        animator?.cancel()
+        animator = ValueAnimator.ofFloat(progress, target).apply {
             duration = 300
             interpolator = DecelerateInterpolator()
             addUpdateListener {
-                thumbPosition = it.animatedValue as Float
+                progress = it.animatedValue as Float
                 invalidate()
             }
             start()
-
-                // Animate thumb size
-                thumbSizeAnimator = ValueAnimator.ofFloat(
-                    thumbSizeProgress,
-                    if (isChecked) 1f else 0f
-                ).apply {
-                    duration = 300
-                    interpolator = DecelerateInterpolator()
-                    addUpdateListener {
-                        thumbSizeProgress = it.animatedValue as Float
-                        invalidate()
-                    }
-                    start()
-                }
         }
     }
 
     private fun Float.dpToPx(): Float = this * resources.displayMetrics.density
 }
-

@@ -53,4 +53,25 @@
     <string name="third_party_licenses_summary">Лицензии включенных библиотек с открытым исходным кодом</string>
     <string name="location_not_present">Местоположение определить не удалось. Откатываемся к магнитному северу.</string>
     <string name="location_reload">Обновить местоположение</string>
+    <string name="rotation_title">Поворот</string>
+    <string name="rotation_summary">Разрешить приложению переключаться между книжной и альбомной ориентацией при повороте устройства.</string>
+    <string name="rounded_bars_title">Скруглённые деления</string>
+    <string name="rounded_bars_summary">Скруглять концы делений на циферблате.</string>
+    <string name="sensor_alert_title">Оповещения датчика</string>
+    <string name="sensor_alert_summary">Автоматически показывать состояние датчика, когда показания ненадёжны.</string>
+    <string name="sensor_sheet_bad">Показания могут быть неточными. Опишите устройством восьмёрку, чтобы откалибровать датчик.</string>
+    <string name="sensor_sheet_good">Показания в норме. Вы можете повторить калибровку в любой момент, описав устройством восьмёрку.</string>
+    <string name="customize_title">Настройка вида</string>
+    <string name="arrow_head_title">Наконечник стрелки</string>
+    <string name="arrow_head_summary">Добавить наконечник стрелки к указателю направления.</string>
+    <string name="hide_title_title">Скрыть заголовок</string>
+        <string name="hide_title_summary">Скрыть заголовки на главном экране.</string>
+    <string name="roundness_title">Скругление</string>
+    <string name="visit_page">Открыть страницу</string>
+    <string name="level_title">Уровень</string>
+    <string name="angle_title">Угол</string>
+    <string name="website">Сайт</string>
+    <string name="sensor_sheet_low">Точность низкая. Опишите устройством восьмёрку, чтобы повысить её.</string>
+    <string name="language">Язык</string>
+    <string name="language_system">Как в системе</string>
 </resources>

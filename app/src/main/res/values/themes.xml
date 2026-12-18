@@ -1,26 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 
-<!--
-  ~ This file is part of Compass.
-  ~ Copyright (C) 2025 Philipp Bobek <philipp.bobek@mailbox.org>
-  ~
-  ~ This program is free software: you can redistribute it and/or modify
-  ~ it under the terms of the GNU General Public License as published by
-  ~ the Free Software Foundation, either version 3 of the License, or
-  ~ (at your option) any later version.
-  ~
-  ~ Compass is distributed in the hope that it will be useful,
-  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
-  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-  ~ GNU General Public License for more details.
-  ~
-  ~ You should have received a copy of the GNU General Public License
-  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
-  -->
-
 <resources>
 
     <style name="Base.Theme.App" parent="Theme.Material3.Light">
+        <item name="settingsCard">@color/settings_card</item>
+        <item name="settingsAlert">@color/sensor_alert</item>
+        <item name="settingsContent">@color/settings_content</item>
+        <item name="settingsContentInverse">@color/settings_content_inverse</item>
+        <item name="settingsMuted">@color/settings_muted</item>
+        <item name="settingsOutline">@color/settings_outline</item>
+        <item name="settingsSwitchOff">@color/settings_switch_off</item>
+        <item name="settingsTrack">@color/settings_track</item>
+        <item name="settingsPressedRipple">@color/settings_pressed_ripple</item>
         <item name="colorPrimary">@color/md_theme_light_primary</item>
         <item name="colorOnPrimary">@color/md_theme_light_onPrimary</item>
         <item name="colorPrimaryContainer">@color/md_theme_light_primaryContainer</item>
@@ -48,7 +39,6 @@
         <item name="colorSurfaceInverse">@color/md_theme_light_inverseSurface</item>
         <item name="colorPrimaryInverse">@color/md_theme_light_inversePrimary</item>
 
-        <!-- Preference Refinements -->
         <item name="preferenceCategoryStyle">@style/Preference.Category.App</item>
         <item name="android:listDivider">@null</item>
         <item name="android:divider">@null</item>
@@ -61,22 +51,18 @@
         <item name="listPreferenceStyle">@style/Widget.App.Preference</item>
         <item name="preferenceInformationStyle">@style/Widget.App.Preference</item>
 
-        <!-- Material 3 Expressive Switch Styles -->
         <item name="android:switchStyle">@style/Widget.App.Switch</item>
 
-        <!-- Force Monochrome Accents -->
         <item name="colorControlNormal">?attr/colorOnSurfaceVariant</item>
         <item name="colorControlActivated">?attr/colorOnBackground</item>
         <item name="colorControlHighlight">?attr/colorOutline</item>
         <item name="colorAccent">?attr/colorOnBackground</item>
 
-        <!-- Force Surface/Background Monochrome -> use expressive palette -->
         <item name="android:colorBackground">@color/md_theme_light_background</item>
         <item name="colorSurface">@color/md_theme_light_surface</item>
         <item name="colorSurfaceVariant">@color/island_light</item>
         <item name="elevationOverlayEnabled">false</item>
 
-        <!-- Rounded Menus and Dialogs -->
         <item name="materialAlertDialogTheme">@style/ThemeOverlay.App.MaterialAlertDialog</item>
         <item name="android:elevation">0dp</item>
     </style>
@@ -85,7 +71,6 @@
         <item name="android:thumb">@drawable/m3_switch_thumb</item>
         <item name="android:track">@drawable/m3_switch_track</item>
 
-        <!-- Proportions enforced by thumb/track drawables (avoid unknown style attrs) -->
     </style>
 
     <style name="ThemeOverlay.App.MaterialAlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
@@ -105,12 +90,10 @@
         <item name="android:statusBarColor">?android:attr/colorBackground</item>
         <item name="android:windowLightStatusBar">?attr/isLightTheme</item>
 
-        <!-- Strict Text Colors -->
         <item name="android:textColorPrimary">?attr/colorOnBackground</item>
         <item name="android:textColorSecondary">?attr/colorOnSurfaceVariant</item>
         <item name="android:textColorHint">?attr/colorOutline</item>
 
-        <!-- Ghost Line Cleanup & Menu Rounding -->
         <item name="android:windowTransitionBackgroundFadeDuration">0</item>
         <item name="android:listDivider">@null</item>
         <item name="android:defaultFocusHighlightEnabled">false</item>
@@ -147,7 +130,6 @@
         <item name="iconTint">?attr/preferenceIconTint</item>
         <item name="android:textAppearanceListItem">@style/TextAppearance.App.Preference.Title</item>
         <item name="android:textAppearanceListItemSmall">@style/TextAppearance.App.Preference.Summary</item>
-        <!-- Ensure preference switches use the app's M3 expressive switch drawables -->
         <item name="android:switchStyle">@style/Widget.App.Switch</item>
     </style>
 

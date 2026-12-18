@@ -53,4 +53,25 @@
     <string name="error">Fehler</string>
     <string name="ok">OK</string>
     <string name="no_thanks">Nein danke</string>
+    <string name="rotation_title">Drehung</string>
+    <string name="rotation_summary">Die App darf beim Drehen des Geräts zwischen Hoch- und Querformat wechseln.</string>
+    <string name="rounded_bars_title">Abgerundete Striche</string>
+    <string name="rounded_bars_summary">Die Enden der Striche auf der Skala abrunden.</string>
+    <string name="sensor_alert_title">Sensorwarnungen</string>
+    <string name="sensor_alert_summary">Den Sensorstatus automatisch anzeigen, wenn die Messwerte unzuverlässig sind.</string>
+    <string name="sensor_sheet_bad">Die Messwerte sind möglicherweise ungenau. Bewege dein Gerät in Form einer 8, um den Sensor zu kalibrieren.</string>
+    <string name="sensor_sheet_good">Die Messwerte sehen gut aus. Du kannst jederzeit neu kalibrieren, indem du dein Gerät in Form einer 8 bewegst.</string>
+    <string name="customize_title">Anpassen</string>
+    <string name="arrow_head_title">Pfeilspitze</string>
+    <string name="arrow_head_summary">Dem Richtungsstrich eine Pfeilspitze hinzufügen.</string>
+    <string name="hide_title_title">Titel ausblenden</string>
+        <string name="hide_title_summary">Titel auf dem Hauptbildschirm ausblenden.</string>
+    <string name="roundness_title">Rundung</string>
+    <string name="visit_page">Seite besuchen</string>
+    <string name="level_title">Wasserwaage</string>
+    <string name="angle_title">Winkel</string>
+    <string name="website">Website</string>
+    <string name="sensor_sheet_low">Die Genauigkeit ist niedrig. Bewege dein Gerät in Form einer 8, um sie zu verbessern.</string>
+    <string name="language">Sprache</string>
+    <string name="language_system">Systemstandard</string>
 </resources>

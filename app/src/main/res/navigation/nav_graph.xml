@@ -35,6 +35,12 @@
         <fragment android:id="@+id/SettingsFragment" android:name="com.earendel.compass.SettingsFragment" android:label="@string/settings">
 
                 <action android:id="@+id/action_SettingsFragment_to_ThirdPartyLicensesFragment" app:destination="@id/ThirdPartyLicensesFragment" />
+
+                <action android:id="@+id/action_SettingsFragment_to_LanguageFragment" app:destination="@id/LanguageFragment"
+                        app:enterAnim="@anim/page_enter"
+                        app:exitAnim="@anim/page_exit"
+                        app:popEnterAnim="@anim/page_pop_enter"
+                        app:popExitAnim="@anim/page_pop_exit" />
         </fragment>
 
         <fragment android:id="@+id/ThirdPartyLicensesFragment" android:name="com.earendel.compass.ThirdPartyLicensesFragment" android:label="@string/third_party_licenses">
@@ -48,5 +54,7 @@
 
                 <argument android:name="licenseContent" android:defaultValue="" app:argType="string" />
         </fragment>
+
+        <fragment android:id="@+id/LanguageFragment" android:name="com.earendel.compass.LanguageFragment" android:label="@string/language" tools:layout="@layout/fragment_language" />
 
 </navigation>

@@ -1,21 +1,3 @@
-/*
- * This file is part of Compass.
- * Copyright (C) 2025 Philipp Bobek <philipp.bobek@mailbox.org>
- *
- * This program is free software: you can redistribute it and/or modify
- * it under the terms of the GNU General Public License as published by
- * the Free Software Foundation, either version 3 of the License, or
- * (at your option) any later version.
- *
- * Compass is distributed in the hope that it will be useful,
- * but WITHOUT ANY WARRANTY; without even the implied warranty of
- * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- * GNU General Public License for more details.
- *
- * You should have received a copy of the GNU General Public License
- * along with this program.  If not, see <http://www.gnu.org/licenses/>.
- */
-
 package com.earendel.compass
 
 import android.Manifest.permission.ACCESS_COARSE_LOCATION
@@ -56,13 +38,13 @@ import androidx.fragment.app.activityViewModels
 import androidx.lifecycle.Lifecycle
 import androidx.navigation.fragment.findNavController
 import com.earendel.compass.databinding.FragmentCompassBinding
-import com.earendel.compass.databinding.SensorAlertDialogViewBinding
 import com.earendel.compass.model.AppError
 import com.earendel.compass.model.Azimuth
 import com.earendel.compass.model.DisplayRotation
 import com.earendel.compass.model.LocationStatus
 import com.earendel.compass.model.RotationVector
 import com.earendel.compass.model.SensorAccuracy
+import com.earendel.compass.preference.PreferenceConstants
 import com.earendel.compass.preference.PreferenceStore
 import com.earendel.compass.util.MathUtils
 import com.earendel.compass.view.CompassViewModel
@@ -111,6 +93,11 @@ class CompassFragment : Fragment() {
             preferenceStore.hapticFeedback.observe(viewLifecycleOwner) {
                 compassViewModel.hapticFeedback.value = it
             }
+            preferenceStore.roundedBars.observe(viewLifecycleOwner) { applyBarStyle(preferenceStore) }
+            preferenceStore.barRoundness.observe(viewLifecycleOwner) { applyBarStyle(preferenceStore) }
+            preferenceStore.headingArrow.observe(viewLifecycleOwner) { enabled ->
+                requireBinding().compass.setHeadingArrow(enabled)
+            }
             preferenceStore.isRotationEnabled.observe(viewLifecycleOwner) { isEnabled ->
                 requireActivity().requestedOrientation = if (isEnabled) {
                     ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED
@@ -120,6 +107,13 @@ class CompassFragment : Fragment() {
                 compassViewModel.isRotationEnabled.value = isEnabled
             }
         }
+    }
+
+    private fun applyBarStyle(preferenceStore: PreferenceStore) {
+        requireBinding().compass.setBarStyle(
+            preferenceStore.roundedBars.value == true,
+            preferenceStore.barRoundness.value ?: PreferenceConstants.BAR_ROUNDNESS_DEFAULT
+        )
     }
 
     private fun setupSystemServices() {

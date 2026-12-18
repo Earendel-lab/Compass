@@ -1,38 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 
-<!--
-  ~ This file is part of Compass.
-  ~ Copyright (C) 2024 Philipp Bobek <philipp.bobek@mailbox.org>
-  ~
-  ~ This program is free software: you can redistribute it and/or modify
-  ~ it under the terms of the GNU General Public License as published by
-  ~ the Free Software Foundation, either version 3 of the License, or
-  ~ (at your option) any later version.
-  ~
-  ~ Compass is distributed in the hope that it will be useful,
-  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
-  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-  ~ GNU General Public License for more details.
-  ~
-  ~ You should have received a copy of the GNU General Public License
-  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
-  -->
-
 <resources>
     <dimen name="root_layout_padding">16dp</dimen>
 
-  <!-- Island / preferences UI -->
-  <dimen name="island_corner_radius">28dp</dimen>
-  <dimen name="island_internal_padding">24dp</dimen>
-  <dimen name="island_horizontal_margin">12dp</dimen>
-  <dimen name="island_vertical_gap">16dp</dimen>
-  <dimen name="preference_icon_size">28dp</dimen>
+    <dimen name="island_corner_radius">28dp</dimen>
+    <dimen name="island_internal_padding">24dp</dimen>
+    <dimen name="island_horizontal_margin">12dp</dimen>
+    <dimen name="island_vertical_gap">16dp</dimen>
+    <dimen name="preference_icon_size">28dp</dimen>
+    <dimen name="title_slide_distance">24dp</dimen>
+    <dimen name="title_swap_distance">6dp</dimen>
 
-    <dimen name="cardinal_direction_text_ratio">0.20f</dimen>
-    <dimen name="degree_text_ratio">0.04f</dimen>
+    <item name="cardinal_direction_text_ratio" format="float" type="dimen">0.20</item>
+    <item name="degree_text_ratio" format="float" type="dimen">0.04</item>
 
-    <dimen name="status_degrees_text_size_factor">0.14f</dimen>
-    <dimen name="status_cardinal_direction_text_size_factor">0.055f</dimen>
-    <dimen name="cardinal_direction_text_size_factor">0.08f</dimen>
-    <dimen name="degree_text_size_factor">0.03f</dimen>
+    <item name="status_degrees_text_size_factor" format="float" type="dimen">0.14</item>
+    <item name="status_cardinal_direction_text_size_factor" format="float" type="dimen">0.055</item>
+    <item name="cardinal_direction_text_size_factor" format="float" type="dimen">0.08</item>
+    <item name="degree_text_size_factor" format="float" type="dimen">0.03</item>
 </resources>

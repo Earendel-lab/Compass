@@ -53,4 +53,25 @@
     <string name="error">Greška</string>
     <string name="ok">U redu</string>
     <string name="no_thanks">Ne, hvala</string>
+    <string name="rotation_title">Rotacija</string>
+    <string name="rotation_summary">Dopusti aplikaciji prebacivanje između okomitog i vodoravnog prikaza pri okretanju uređaja.</string>
+    <string name="rounded_bars_title">Zaobljene crtice</string>
+    <string name="rounded_bars_summary">Zaobli krajeve crtica na brojčaniku.</string>
+    <string name="sensor_alert_title">Upozorenja senzora</string>
+    <string name="sensor_alert_summary">Automatski prikaži stanje senzora kada su očitanja nepouzdana.</string>
+    <string name="sensor_sheet_bad">Očitanja mogu biti netočna. Pomičite uređaj u obliku osmice kako biste kalibrirali senzor.</string>
+    <string name="sensor_sheet_good">Očitanja su dobra. Možete ponovno kalibrirati u bilo kojem trenutku pomicanjem uređaja u obliku osmice.</string>
+    <string name="customize_title">Prilagodba</string>
+    <string name="arrow_head_title">Vrh strelice</string>
+    <string name="arrow_head_summary">Dodaj vrh strelice na oznaku smjera.</string>
+    <string name="hide_title_title">Sakrij naslov</string>
+        <string name="hide_title_summary">Sakrij naslove na glavnom zaslonu.</string>
+    <string name="roundness_title">Zaobljenost</string>
+    <string name="visit_page">Posjeti stranicu</string>
+    <string name="level_title">Libela</string>
+    <string name="angle_title">Kut</string>
+    <string name="website">Web-stranica</string>
+    <string name="sensor_sheet_low">Točnost je niska. Pomičite uređaj u obliku osmice kako biste je poboljšali.</string>
+    <string name="language">Jezik</string>
+    <string name="language_system">Zadano sustavom</string>
 </resources>

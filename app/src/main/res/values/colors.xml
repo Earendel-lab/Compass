@@ -1,25 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 
-<!--
-  ~ This file is part of Compass.
-  ~ Copyright (C) 2023 Philipp Bobek <philipp.bobek@mailbox.org>
-  ~
-  ~ This program is free software: you can redistribute it and/or modify
-  ~ it under the terms of the GNU General Public License as published by
-  ~ the Free Software Foundation, either version 3 of the License, or
-  ~ (at your option) any later version.
-  ~
-  ~ Compass is distributed in the hope that it will be useful,
-  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
-  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-  ~ GNU General Public License for more details.
-  ~
-  ~ You should have received a copy of the GNU General Public License
-  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
-  -->
-
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="UnusedResources">
-  <!-- Monochrome Palette -->
   <color name="pure_black">#000000</color>
   <color name="pure_white">#FFFFFF</color>
   <color name="gray_dark">#1A1A1A</color>
@@ -30,7 +11,6 @@
   <color name="divider_dark">#1AFFFFFF</color>
   <color name="green_level">#00D900</color>
 
-  <!-- Material Light Monochrome -->
   <color name="md_theme_light_primary">#000000</color>
   <color name="md_theme_light_onPrimary">#FFFFFF</color>
   <color name="md_theme_light_primaryContainer">#EEEEEE</color>
@@ -62,7 +42,6 @@
   <color name="md_theme_light_outlineVariant">#E0E0E0</color>
   <color name="md_theme_light_scrim">#000000</color>
 
-  <!-- Material Dark Monochrome -->
   <color name="md_theme_dark_primary">#FFFFFF</color>
   <color name="md_theme_dark_onPrimary">#000000</color>
   <color name="md_theme_dark_primaryContainer">#333333</color>
@@ -84,9 +63,7 @@
   <color name="md_theme_dark_surface">#000000</color>
   <color name="md_theme_dark_onSurface">#FFFFFF</color>
   <color name="md_theme_dark_surfaceVariant">#1B1B1B</color>
-  <!-- Island / card colors per user request -->
   <color name="island_dark">#1B1B1B</color>
-  <!-- Light mode containers should be pure white per revamp -->
   <color name="island_light">#FFFFFF</color>
   <color name="md_theme_dark_onSurfaceVariant">#E0E0E0</color>
   <color name="md_theme_dark_outline">#333333</color>
@@ -97,4 +74,13 @@
   <color name="md_theme_dark_surfaceTint">#FFFFFF</color>
   <color name="md_theme_dark_outlineVariant">#1F1F1F</color>
   <color name="md_theme_dark_scrim">#000000</color>
+  <color name="settings_card">#FCFCFC</color>
+  <color name="settings_content">#000000</color>
+  <color name="settings_muted">#606060</color>
+  <color name="settings_outline">#E0E0E0</color>
+  <color name="settings_switch_off">#929292</color>
+  <color name="settings_pressed_ripple">#1F000000</color>
+  <color name="settings_track">#D0D0D0</color>
+  <color name="settings_content_inverse">#FFFFFF</color>
+    <color name="sensor_alert">#d71921</color>
 </resources>

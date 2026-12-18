@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="?attr/settingsPressedRipple">
+    <item>
+        <selector android:enterFadeDuration="120" android:exitFadeDuration="160">
+            <item android:state_pressed="true">
+                <shape>
+                    <solid android:color="?attr/settingsCard" />
+                    <corners
+                        android:topLeftRadius="8dp"
+                        android:topRightRadius="8dp"
+                        android:bottomLeftRadius="12dp"
+                        android:bottomRightRadius="12dp" />
+                </shape>
+            </item>
+            <item>
+                <shape>
+                    <solid android:color="?attr/settingsCard" />
+                    <corners
+                        android:topLeftRadius="4dp"
+                        android:topRightRadius="4dp"
+                        android:bottomLeftRadius="18dp"
+                        android:bottomRightRadius="18dp" />
+                </shape>
+            </item>
+        </selector>
+    </item>
+</ripple>

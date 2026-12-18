@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Settings.ChoiceRow">
+
+    <LinearLayout style="@style/Settings.Texts">
+
+        <TextView
+            android:id="@+id/language_name"
+            style="@style/Settings.Title"
+            android:textAlignment="viewStart" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/language_radio"
+        style="@style/Settings.Radio" />
+</LinearLayout>

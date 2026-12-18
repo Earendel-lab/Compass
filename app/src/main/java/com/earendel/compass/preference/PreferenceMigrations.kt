@@ -33,9 +33,6 @@ class PreferenceMigrations(context: Context) {
 
     private val sharedPreferences: SharedPreferences = PreferenceManager.getDefaultSharedPreferences(context)
 
-    /**
-     * Migrate night_mode preference from integer to string values
-     */
     fun migrateV5() {
         val migrated = sharedPreferences.getBoolean(MIGRATION_V11, false)
 

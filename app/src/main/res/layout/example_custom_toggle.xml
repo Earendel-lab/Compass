@@ -5,7 +5,6 @@
     android:orientation="vertical"
     android:padding="16dp">
 
-    <!-- Example 1: Basic toggle -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -28,7 +27,6 @@
 
     </LinearLayout>
 
-    <!-- Example 2: Another toggle -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

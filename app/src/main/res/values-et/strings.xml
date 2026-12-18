@@ -53,4 +53,25 @@
     <string name="haptic_feedback_summary">Suuna muutumisel kompass vibreerib.</string>
     <string name="sensor_calibration_text">Sa võid alati parandada anduri täpsust liigutades oma nutiseadet 8-laadse mustri järgi.</string>
     <string name="location_loading">Ootame asukoha tuvastamist</string>
+    <string name="rotation_title">Pööramine</string>
+    <string name="rotation_summary">Luba rakendusel seadme pööramisel vahetada püst- ja rõhtpaigutust.</string>
+    <string name="rounded_bars_title">Ümarad jooned</string>
+    <string name="rounded_bars_summary">Ümarda sihverplaadi joonte otsad.</string>
+    <string name="sensor_alert_title">Anduri hoiatused</string>
+    <string name="sensor_alert_summary">Kuva anduri olek automaatselt, kui näidud on ebausaldusväärsed.</string>
+    <string name="sensor_sheet_bad">Näidud võivad olla ebatäpsed. Anduri kalibreerimiseks liiguta seadet kaheksakujuliselt.</string>
+    <string name="sensor_sheet_good">Näidud on head. Saad igal ajal uuesti kalibreerida, liigutades seadet kaheksakujuliselt.</string>
+    <string name="customize_title">Kohanda</string>
+    <string name="arrow_head_title">Nooleots</string>
+    <string name="arrow_head_summary">Lisa suunajoonele nooleots.</string>
+    <string name="hide_title_title">Peida pealkiri</string>
+        <string name="hide_title_summary">Peida avakuva pealkirjad.</string>
+    <string name="roundness_title">Ümarus</string>
+    <string name="visit_page">Külasta lehte</string>
+    <string name="level_title">Vesilood</string>
+    <string name="angle_title">Nurk</string>
+    <string name="website">Veebisait</string>
+    <string name="sensor_sheet_low">Täpsus on madal. Selle parandamiseks liiguta seadet kaheksakujuliselt.</string>
+    <string name="language">Keel</string>
+    <string name="language_system">Süsteemi vaikeväärtus</string>
 </resources>

@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Hardcore Monochrome Purge: Replacing ALL teal/green with shades of White/Gray -->
     <color name="md_theme_dark_primary">#FFFFFF</color>
     <color name="md_theme_dark_onPrimary">#000000</color>
     <color name="md_theme_dark_primaryContainer">#333333</color>
@@ -31,4 +30,11 @@
     <color name="md_theme_dark_surfaceTint">#000000</color>
     <color name="md_theme_dark_outlineVariant">#333333</color>
     <color name="md_theme_dark_scrim">#000000</color>
+  <color name="settings_card">#121212</color>
+  <color name="settings_content">#FFFFFF</color>
+  <color name="settings_muted">#B0B0B0</color>
+  <color name="settings_outline">#303030</color>
+  <color name="settings_pressed_ripple">#1FFFFFFF</color>
+  <color name="settings_track">#404040</color>
+  <color name="settings_content_inverse">#000000</color>
 </resources>

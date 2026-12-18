@@ -53,4 +53,25 @@
     <string name="error">エラー</string>
     <string name="ok">OK</string>
     <string name="no_thanks">結構です</string>
+    <string name="rotation_title">回転</string>
+    <string name="rotation_summary">端末の向きに合わせて、縦向きと横向きを切り替えます。</string>
+    <string name="rounded_bars_title">丸いバー</string>
+    <string name="rounded_bars_summary">ダイヤルのバーの端を丸くします。</string>
+    <string name="sensor_alert_title">センサーの通知</string>
+    <string name="sensor_alert_summary">測定値が信頼できないとき、センサーの状態を自動的に表示します。</string>
+    <string name="sensor_sheet_bad">測定値がずれている可能性があります。端末を8の字に動かしてセンサーを調整してください。</string>
+    <string name="sensor_sheet_good">測定値は良好です。端末を8の字に動かすと、いつでも再調整できます。</string>
+    <string name="customize_title">カスタマイズ</string>
+    <string name="arrow_head_title">矢印の先端</string>
+    <string name="arrow_head_summary">方位バーに矢印の先端を追加します。</string>
+    <string name="hide_title_title">タイトルを非表示</string>
+        <string name="hide_title_summary">メイン画面のタイトルを非表示にします。</string>
+    <string name="roundness_title">丸み</string>
+    <string name="visit_page">ページを開く</string>
+    <string name="level_title">水準器</string>
+    <string name="angle_title">角度</string>
+    <string name="website">ウェブサイト</string>
+    <string name="sensor_sheet_low">精度が低くなっています。端末を8の字に動かすと改善できます。</string>
+    <string name="language">言語</string>
+    <string name="language_system">システムのデフォルト</string>
 </resources>

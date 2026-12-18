@@ -53,4 +53,25 @@
     <string name="error">Ertreur</string>
     <string name="ok">OK</string>
     <string name="no_thanks">Non merci</string>
+    <string name="rotation_title">Rotation</string>
+    <string name="rotation_summary">Autoriser l’application à passer en mode portrait ou paysage quand vous tournez l’appareil.</string>
+    <string name="rounded_bars_title">Barres arrondies</string>
+    <string name="rounded_bars_summary">Arrondir les extrémités des barres du cadran.</string>
+    <string name="sensor_alert_title">Alertes du capteur</string>
+    <string name="sensor_alert_summary">Afficher automatiquement l’état du capteur quand les mesures ne sont pas fiables.</string>
+    <string name="sensor_sheet_bad">Les mesures sont peut-être imprécises. Décrivez un 8 avec votre appareil pour étalonner le capteur.</string>
+    <string name="sensor_sheet_good">Les mesures sont bonnes. Vous pouvez réétalonner à tout moment en décrivant un 8 avec votre appareil.</string>
+    <string name="customize_title">Personnaliser</string>
+    <string name="arrow_head_title">Pointe de flèche</string>
+    <string name="arrow_head_summary">Ajouter une pointe de flèche à la barre de direction.</string>
+    <string name="hide_title_title">Masquer le titre</string>
+        <string name="hide_title_summary">Masquer les titres sur l’écran principal.</string>
+    <string name="roundness_title">Arrondi</string>
+    <string name="visit_page">Visiter la page</string>
+    <string name="level_title">Niveau</string>
+    <string name="angle_title">Angle</string>
+    <string name="website">Site web</string>
+    <string name="sensor_sheet_low">La précision est faible. Décrivez un 8 avec votre appareil pour l’améliorer.</string>
+    <string name="language">Langue</string>
+    <string name="language_system">Langue du système</string>
 </resources>

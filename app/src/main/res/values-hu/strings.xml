@@ -51,4 +51,27 @@
     <string name="error">Hiba</string>
     <string name="ok">OK</string>
     <string name="no_thanks">Nem, köszönöm</string>
+    <string name="rotation_title">Forgatás</string>
+    <string name="rotation_summary">Az alkalmazás az eszköz forgatásakor válthat álló és fekvő nézet között.</string>
+    <string name="rounded_bars_title">Lekerekített vonalak</string>
+    <string name="rounded_bars_summary">A számlap vonalvégeinek lekerekítése.</string>
+    <string name="sensor_alert_title">Érzékelőriasztások</string>
+    <string name="sensor_alert_summary">Az érzékelő állapotának automatikus megjelenítése, ha a mérések megbízhatatlanok.</string>
+    <string name="sensor_sheet_bad">A mérések pontatlanok lehetnek. A kalibráláshoz mozgasd az eszközt nyolcas alakban.</string>
+    <string name="sensor_sheet_good">A mérések jónak tűnnek. Bármikor újrakalibrálhatod, ha az eszközt nyolcas alakban mozgatod.</string>
+    <string name="customize_title">Testreszabás</string>
+    <string name="arrow_head_title">Nyílhegy</string>
+    <string name="arrow_head_summary">Nyílhegy hozzáadása az irányjelzőhöz.</string>
+    <string name="hide_title_title">Cím elrejtése</string>
+        <string name="hide_title_summary">Címek elrejtése a főképernyőn.</string>
+    <string name="roundness_title">Kerekítés</string>
+    <string name="visit_page">Oldal megnyitása</string>
+    <string name="level_title">Vízmérték</string>
+    <string name="angle_title">Szög</string>
+    <string name="website">Weboldal</string>
+    <string name="sensor_sheet_low">A pontosság alacsony. A javításához mozgasd az eszközt nyolcas alakban.</string>
+    <string name="language">Nyelv</string>
+    <string name="language_system">Rendszer alapértelmezése</string>
+    <string name="third_party_licenses">Harmadik féltől származó licencek</string>
+    <string name="third_party_licenses_summary">Nyílt forráskódú könyvtárak</string>
 </resources>

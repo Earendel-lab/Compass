@@ -53,4 +53,25 @@
     <string name="error">Грешка</string>
     <string name="ok">Во ред</string>
     <string name="no_thanks">Не, благодарам</string>
+    <string name="rotation_title">Ротација</string>
+    <string name="rotation_summary">Дозволете апликацијата да се менува меѓу портретен и пејзажен приказ кога го вртите уредот.</string>
+    <string name="rounded_bars_title">Заоблени линии</string>
+    <string name="rounded_bars_summary">Заоблете ги краевите на линиите на бројчаникот.</string>
+    <string name="sensor_alert_title">Предупредувања од сензорот</string>
+    <string name="sensor_alert_summary">Автоматски прикажувај ја состојбата на сензорот кога отчитувањата се несигурни.</string>
+    <string name="sensor_sheet_bad">Отчитувањата може да се неточни. Движете го уредот во облик на осмица за да го калибрирате сензорот.</string>
+    <string name="sensor_sheet_good">Отчитувањата се добри. Може повторно да калибрирате во секое време движејќи го уредот во облик на осмица.</string>
+    <string name="customize_title">Приспособување</string>
+    <string name="arrow_head_title">Врв на стрелка</string>
+    <string name="arrow_head_summary">Додадете врв на стрелка на линијата за насока.</string>
+    <string name="hide_title_title">Скриј го насловот</string>
+        <string name="hide_title_summary">Сокријте ги насловите на главниот екран.</string>
+    <string name="roundness_title">Заобленост</string>
+    <string name="visit_page">Посети ја страницата</string>
+    <string name="level_title">Либела</string>
+    <string name="angle_title">Агол</string>
+    <string name="website">Веб-страница</string>
+    <string name="sensor_sheet_low">Прецизноста е ниска. Движете го уредот во облик на осмица за да ја подобрите.</string>
+    <string name="language">Јазик</string>
+    <string name="language_system">Стандарден системски</string>
 </resources>

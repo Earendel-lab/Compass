@@ -46,9 +46,8 @@
     <string name="author">Author</string>
     <string name="license">License</string>
     <string name="third_party_licenses">Third-party licenses</string>
-    <string name="third_party_licenses_summary">Licenses of included open source libraries</string>
+    <string name="third_party_licenses_summary">Open source libraries</string>
     <string name="source_code">Source code</string>
-    <string name="original_source_code">Original Source code</string>
     <string name="version">Version</string>
     <string name="error_message">An error occurred.\nMessage: %1$s\nCode: %2$s</string>
     <string name="error">Error</string>
@@ -73,4 +72,24 @@
     <string name="degree_330_text" translatable="false">330</string>
     <string name="rotation_title">Rotation</string>
     <string name="rotation_summary">Allow the app to switch between portrait and landscape modes as you rotate the device.</string>
+    <string name="rounded_bars_title">Rounded bars</string>
+    <string name="rounded_bars_summary">Round the ends of the bars on the dial.</string>
+    <string name="sensor_alert_title">Sensor alerts</string>
+    <string name="sensor_alert_summary">Show the sensor status automatically when readings are unreliable.</string>
+    <string name="sensor_sheet_bad">Readings may be off. Move your device in a figure 8 pattern to calibrate the sensor.</string>
+    <string name="sensor_sheet_good">Readings look good. You can recalibrate at any time by moving your device in a figure 8 pattern.</string>
+    <string name="customize_title">Customize</string>
+    <string name="arrow_head_title">Arrow head</string>
+    <string name="arrow_head_summary">Add an arrow head to the heading bar.</string>
+    <string name="hide_title_title">Hide title</string>
+        <string name="hide_title_summary">Hide titles on the main screen.</string>
+    <string name="percent_value" translatable="false">%1$d%%</string>
+    <string name="roundness_title">Roundness</string>
+    <string name="visit_page">Visit page</string>
+    <string name="level_title">Level</string>
+    <string name="angle_title">Angle</string>
+  <string name="website">Website</string>
+    <string name="sensor_sheet_low">Accuracy is low. Move your device in a figure 8 pattern to improve it.</string>
+    <string name="language">Language</string>
+    <string name="language_system">System default</string>
 </resources>

@@ -53,4 +53,25 @@
     <string name="error">Σφάλμα</string>
     <string name="ok">Εντάξει</string>
     <string name="no_thanks">Όχι Ευχαριστώ</string>
+    <string name="rotation_title">Περιστροφή</string>
+    <string name="rotation_summary">Να επιτρέπεται η εναλλαγή μεταξύ κατακόρυφου και οριζόντιου προσανατολισμού όταν περιστρέφετε τη συσκευή.</string>
+    <string name="rounded_bars_title">Στρογγυλεμένες γραμμές</string>
+    <string name="rounded_bars_summary">Στρογγυλεύει τα άκρα των γραμμών στον δίσκο.</string>
+    <string name="sensor_alert_title">Ειδοποιήσεις αισθητήρα</string>
+    <string name="sensor_alert_summary">Αυτόματη εμφάνιση της κατάστασης του αισθητήρα όταν οι ενδείξεις δεν είναι αξιόπιστες.</string>
+    <string name="sensor_sheet_bad">Οι ενδείξεις μπορεί να είναι ανακριβείς. Κινήστε τη συσκευή σχηματίζοντας τον αριθμό 8 για βαθμονόμηση.</string>
+    <string name="sensor_sheet_good">Οι ενδείξεις είναι καλές. Μπορείτε να βαθμονομήσετε ξανά ανά πάσα στιγμή κινώντας τη συσκευή σε σχήμα 8.</string>
+    <string name="customize_title">Προσαρμογή</string>
+    <string name="arrow_head_title">Αιχμή βέλους</string>
+    <string name="arrow_head_summary">Προσθήκη αιχμής βέλους στη γραμμή κατεύθυνσης.</string>
+    <string name="hide_title_title">Απόκρυψη τίτλου</string>
+        <string name="hide_title_summary">Απόκρυψη τίτλων στην κύρια οθόνη.</string>
+    <string name="roundness_title">Στρογγύλεμα</string>
+    <string name="visit_page">Επίσκεψη σελίδας</string>
+    <string name="level_title">Αλφάδι</string>
+    <string name="angle_title">Γωνία</string>
+    <string name="website">Ιστότοπος</string>
+    <string name="sensor_sheet_low">Η ακρίβεια είναι χαμηλή. Κινήστε τη συσκευή σε σχήμα 8 για να βελτιωθεί.</string>
+    <string name="language">Γλώσσα</string>
+    <string name="language_system">Προεπιλογή συστήματος</string>
 </resources>

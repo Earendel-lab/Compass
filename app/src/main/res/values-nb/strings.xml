@@ -53,4 +53,25 @@
     <string name="error">Feil</string>
     <string name="ok">OK</string>
     <string name="no_thanks">Nei takk</string>
+    <string name="rotation_title">Rotasjon</string>
+    <string name="rotation_summary">La appen bytte mellom stående og liggende visning når du snur enheten.</string>
+    <string name="rounded_bars_title">Avrundede streker</string>
+    <string name="rounded_bars_summary">Rund av endene på strekene på skiven.</string>
+    <string name="sensor_alert_title">Sensorvarsler</string>
+    <string name="sensor_alert_summary">Vis sensorstatus automatisk når målingene er upålitelige.</string>
+    <string name="sensor_sheet_bad">Målingene kan være unøyaktige. Beveg enheten i et åttetall for å kalibrere sensoren.</string>
+    <string name="sensor_sheet_good">Målingene ser bra ut. Du kan kalibrere på nytt når som helst ved å bevege enheten i et åttetall.</string>
+    <string name="customize_title">Tilpass</string>
+    <string name="arrow_head_title">Pilspiss</string>
+    <string name="arrow_head_summary">Legg til en pilspiss på retningsstreken.</string>
+    <string name="hide_title_title">Skjul tittel</string>
+        <string name="hide_title_summary">Skjul titler på hovedskjermen.</string>
+    <string name="roundness_title">Rundhet</string>
+    <string name="visit_page">Besøk siden</string>
+    <string name="level_title">Vater</string>
+    <string name="angle_title">Vinkel</string>
+    <string name="website">Nettsted</string>
+    <string name="sensor_sheet_low">Nøyaktigheten er lav. Beveg enheten i et åttetall for å forbedre den.</string>
+    <string name="language">Språk</string>
+    <string name="language_system">Systemstandard</string>
 </resources>

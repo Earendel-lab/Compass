@@ -53,4 +53,25 @@
     <string name="error">Hata</string>
     <string name="ok">Tamam</string>
     <string name="no_thanks">Hayır, teşekkürler</string>
+    <string name="rotation_title">Döndürme</string>
+    <string name="rotation_summary">Cihazı çevirdiğinizde uygulamanın dikey ve yatay mod arasında geçiş yapmasına izin ver.</string>
+    <string name="rounded_bars_title">Yuvarlak çizgiler</string>
+    <string name="rounded_bars_summary">Kadrandaki çizgilerin uçlarını yuvarlat.</string>
+    <string name="sensor_alert_title">Sensör uyarıları</string>
+    <string name="sensor_alert_summary">Ölçümler güvenilir olmadığında sensör durumunu otomatik göster.</string>
+    <string name="sensor_sheet_bad">Ölçümler hatalı olabilir. Sensörü kalibre etmek için cihazınızı 8 şeklinde hareket ettirin.</string>
+    <string name="sensor_sheet_good">Ölçümler iyi görünüyor. Cihazınızı 8 şeklinde hareket ettirerek istediğiniz zaman yeniden kalibre edebilirsiniz.</string>
+    <string name="customize_title">Özelleştir</string>
+    <string name="arrow_head_title">Ok ucu</string>
+    <string name="arrow_head_summary">Yön çizgisine bir ok ucu ekle.</string>
+    <string name="hide_title_title">Başlığı gizle</string>
+        <string name="hide_title_summary">Ana ekrandaki başlıkları gizle.</string>
+    <string name="roundness_title">Yuvarlaklık</string>
+    <string name="visit_page">Sayfayı ziyaret et</string>
+    <string name="level_title">Su terazisi</string>
+    <string name="angle_title">Açı</string>
+    <string name="website">Web sitesi</string>
+    <string name="sensor_sheet_low">Doğruluk düşük. İyileştirmek için cihazınızı 8 şeklinde hareket ettirin.</string>
+    <string name="language">Dil</string>
+    <string name="language_system">Sistem varsayılanı</string>
 </resources>

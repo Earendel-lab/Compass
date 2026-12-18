@@ -53,4 +53,25 @@
     <string name="error">Xatolik</string>
     <string name="ok">OK</string>
     <string name="no_thanks">Yo‘q rahmat</string>
+    <string name="rotation_title">Aylantirish</string>
+    <string name="rotation_summary">Qurilmani burganda ilova tik va yotiq holat o‘rtasida almashsin.</string>
+    <string name="rounded_bars_title">Yumaloq chiziqlar</string>
+    <string name="rounded_bars_summary">Siferblatdagi chiziqlar uchini yumaloqlash.</string>
+    <string name="sensor_alert_title">Sensor ogohlantirishlari</string>
+    <string name="sensor_alert_summary">Ko‘rsatkichlar ishonchsiz bo‘lganda sensor holatini avtomatik ko‘rsatish.</string>
+    <string name="sensor_sheet_bad">Ko‘rsatkichlar noto‘g‘ri bo‘lishi mumkin. Sensorni sozlash uchun qurilmani 8 shaklida harakatlantiring.</string>
+    <string name="sensor_sheet_good">Ko‘rsatkichlar yaxshi. Qurilmani 8 shaklida harakatlantirib, istalgan vaqtda qayta sozlashingiz mumkin.</string>
+    <string name="customize_title">Moslashtirish</string>
+    <string name="arrow_head_title">O‘q uchi</string>
+    <string name="arrow_head_summary">Yo‘nalish chizig‘iga o‘q uchini qo‘shish.</string>
+    <string name="hide_title_title">Sarlavhani yashirish</string>
+        <string name="hide_title_summary">Asosiy ekrandagi sarlavhalarni yashirish.</string>
+    <string name="roundness_title">Yumaloqlik</string>
+    <string name="visit_page">Sahifaga o‘tish</string>
+    <string name="level_title">Sathni o‘lchagich</string>
+    <string name="angle_title">Burchak</string>
+    <string name="website">Veb-sayt</string>
+    <string name="sensor_sheet_low">Aniqlik past. Uni yaxshilash uchun qurilmani 8 shaklida harakatlantiring.</string>
+    <string name="language">Til</string>
+    <string name="language_system">Tizim bo‘yicha</string>
 </resources>

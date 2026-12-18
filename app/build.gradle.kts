@@ -18,9 +18,8 @@
 
 plugins {
     alias(libs.plugins.android.application)
-    alias(libs.plugins.kotlin.android)
     id("com.google.android.gms.oss-licenses-plugin")
-    id("kotlin-kapt")
+    alias(libs.plugins.android.legacy.kapt)
 }
 
 java {
@@ -37,8 +36,8 @@ android {
         applicationId = "com.earendel.compass"
         minSdk = 23
         targetSdk = 36
-        versionCode = 31
-        versionName = "1.5"
+        versionCode = 32
+        versionName = "1.6"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
@@ -56,6 +55,11 @@ android {
             )
         }
     }
+    bundle {
+        language {
+            enableSplit = false
+        }
+    }
     buildFeatures {
         buildConfig = true
         dataBinding = true
@@ -65,8 +69,8 @@ android {
     }
     testOptions {
         managedDevices {
-            devices {
-                maybeCreate<com.android.build.api.dsl.ManagedVirtualDevice>("pixel9api34").apply {
+            allDevices {
+                create<com.android.build.api.dsl.ManagedVirtualDevice>("pixel9api34") {
                     device = "Pixel 9"
                     apiLevel = 34
                     systemImageSource = "aosp"

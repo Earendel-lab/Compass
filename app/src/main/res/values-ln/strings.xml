@@ -53,4 +53,25 @@
     <string name="about">Mokeli</string>
     <string name="third_party_licenses_summary">Masásɛ ma kɔbɛ ebandela nsɔ́mí ekɔ́tisí</string>
     <string name="source_code">Kɔ́́de ya ebandela</string>
+    <string name="rotation_title">Kobaluka</string>
+    <string name="rotation_summary">Pesa nzela na application ebongwana na ntelemi to na bolali ntango ozobalusa aparɛyi.</string>
+    <string name="rounded_bars_title">Balinye ya libungutulu</string>
+    <string name="rounded_bars_summary">Kata nsuka ya balinye na cadran libungutulu.</string>
+    <string name="sensor_alert_title">Makebisi ya capteur</string>
+    <string name="sensor_alert_summary">Lakisa ezalela ya capteur yango moko ntango bameko ezali ya kondima te.</string>
+    <string name="sensor_sheet_bad">Bameko ekoki kozala ya solo te. Ningisa aparɛyi na yo na lolenge ya 8 mpo na kobongisa capteur.</string>
+    <string name="sensor_sheet_good">Bameko ezali malamu. Okoki kobongisa lisusu ntango nyonso soki oningisi aparɛyi na lolenge ya 8.</string>
+    <string name="customize_title">Bongisa</string>
+    <string name="arrow_head_title">Moto ya likula</string>
+    <string name="arrow_head_summary">Bakisa moto ya likula na molinye ya nzela.</string>
+    <string name="hide_title_title">Bomba titre</string>
+        <string name="hide_title_summary">Bomba mitó ya titre na écran principal.</string>
+    <string name="roundness_title">Libungutulu</string>
+    <string name="visit_page">Tala lokasa</string>
+    <string name="level_title">Niveau</string>
+    <string name="angle_title">Angle</string>
+    <string name="website">Site web</string>
+    <string name="sensor_sheet_low">Bosikisiki ezali moke. Ningisa aparɛyi na yo na lolenge ya 8 mpo na kobongisa yango.</string>
+    <string name="language">Lokota</string>
+    <string name="language_system">Lokota ya système</string>
 </resources>

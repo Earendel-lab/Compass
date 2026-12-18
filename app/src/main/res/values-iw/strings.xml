@@ -53,4 +53,25 @@
     <string name="cardinal_direction_west">מערב</string>
     <string name="error_message">אירעה שגיאה.\nהודעה: %1$s\nקוד: %2$s</string>
     <string name="cardinal_direction_north">צפון</string>
+    <string name="rotation_title">סיבוב</string>
+    <string name="rotation_summary">לאפשר לאפליקציה לעבור בין תצוגה לאורך ולרוחב בעת סיבוב המכשיר.</string>
+    <string name="rounded_bars_title">פסים מעוגלים</string>
+    <string name="rounded_bars_summary">עיגול קצות הפסים בחוגה.</string>
+    <string name="sensor_alert_title">התראות חיישן</string>
+    <string name="sensor_alert_summary">הצגת מצב החיישן אוטומטית כשהקריאות אינן אמינות.</string>
+    <string name="sensor_sheet_bad">ייתכן שהקריאות אינן מדויקות. יש להניע את המכשיר בצורת 8 כדי לכייל את החיישן.</string>
+    <string name="sensor_sheet_good">הקריאות נראות תקינות. אפשר לכייל מחדש בכל עת על ידי הנעת המכשיר בצורת 8.</string>
+    <string name="customize_title">התאמה אישית</string>
+    <string name="arrow_head_title">ראש חץ</string>
+    <string name="arrow_head_summary">הוספת ראש חץ לפס הכיוון.</string>
+    <string name="hide_title_title">הסתרת הכותרת</string>
+        <string name="hide_title_summary">הסתרת כותרות במסך הראשי.</string>
+    <string name="roundness_title">מידת העיגול</string>
+    <string name="visit_page">ביקור בדף</string>
+    <string name="level_title">פלס</string>
+    <string name="angle_title">זווית</string>
+    <string name="website">אתר</string>
+    <string name="sensor_sheet_low">הדיוק נמוך. יש להניע את המכשיר בצורת 8 כדי לשפר אותו.</string>
+    <string name="language">שפה</string>
+    <string name="language_system">ברירת המחדל של המערכת</string>
 </resources>

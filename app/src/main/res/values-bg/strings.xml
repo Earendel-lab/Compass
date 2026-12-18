@@ -53,4 +53,25 @@
     <string name="error">Грешка</string>
     <string name="ok">Добре</string>
     <string name="no_thanks">Не, благодаря!</string>
+    <string name="rotation_title">Завъртане</string>
+    <string name="rotation_summary">Позволява на приложението да преминава между портретен и пейзажен режим при завъртане на устройството.</string>
+    <string name="rounded_bars_title">Заоблени ленти</string>
+    <string name="rounded_bars_summary">Заобля краищата на лентите върху циферблата.</string>
+    <string name="sensor_alert_title">Известия за сензора</string>
+    <string name="sensor_alert_summary">Автоматично показва състоянието на сензора, когато показанията са ненадеждни.</string>
+    <string name="sensor_sheet_bad">Показанията може да са неточни. Движете устройството във формата на осмица, за да калибрирате сензора.</string>
+    <string name="sensor_sheet_good">Показанията изглеждат добри. Можете да калибрирате отново по всяко време, като движите устройството във формата на осмица.</string>
+    <string name="customize_title">Персонализиране</string>
+    <string name="arrow_head_title">Връх на стрелка</string>
+    <string name="arrow_head_summary">Добавя връх на стрелка към лентата за посоката.</string>
+    <string name="hide_title_title">Скриване на заглавието</string>
+        <string name="hide_title_summary">Скриване на заглавията на главния екран.</string>
+    <string name="roundness_title">Заобленост</string>
+    <string name="visit_page">Посетете страницата</string>
+    <string name="level_title">Нивелир</string>
+    <string name="angle_title">Ъгъл</string>
+    <string name="website">Уебсайт</string>
+    <string name="sensor_sheet_low">Точността е ниска. Движете устройството във формата на осмица, за да я подобрите.</string>
+    <string name="language">Език</string>
+    <string name="language_system">Според системата</string>
 </resources>
